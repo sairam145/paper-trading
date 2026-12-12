@@ -1,0 +1,9 @@
+Paper trading 2026-10-08 23:00 -> 2026-12-12 09:00 UTC (64.4 days) | BTC now $47,625
+           bot  equity_$  return_%  per_30d_$  worst_drop_%  closed_trades  win_rate  open_slices  exposure_$  halted
+all_metrics_1x    918.99     -8.10     -37.73         20.35             89      0.48            0        0.00   False
+ trend_only_2x    910.55     -8.94     -41.66         32.49             72      0.47            1     -307.51   False
+all_metrics_5x    824.83    -17.52     -81.58         41.36             69      0.48            0        0.00    True
+all_metrics_2x    823.84    -17.62     -82.04         37.90             89      0.48            0        0.00   False
+oscillators_2x    759.80    -24.02    -111.87         34.63             91      0.47            2      498.80   False
+  dist_ma20_2x    756.25    -24.37    -113.52         38.84             74      0.36            0        0.00   False
+ volume_vol_2x    558.65    -44.13    -205.54         45.09             82      0.41            0        0.00    True
