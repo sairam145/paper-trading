@@ -1,0 +1,2000 @@
+2026-12-23 07:05:00,923    oscillators_2x   equity $   760.90  exposure $       -0  
+2026-12-23 07:05:00,923    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 07:05:00,923    dist_ma20_2x     equity $   805.99  exposure $     -803  
+2026-12-23 07:05:00,926 hour 2026-12-23 06:00 UTC  BTC $47,214
+2026-12-23 07:05:00,926    all_metrics_1x   equity $   920.04  exposure $     -153  
+2026-12-23 07:05:00,926    all_metrics_2x   equity $   825.72  exposure $     -276  
+2026-12-23 07:05:00,926    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 07:05:00,926    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 07:05:00,926    oscillators_2x   equity $   760.90  exposure $       -0  
+2026-12-23 07:05:00,926    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 07:05:00,926    dist_ma20_2x     equity $   803.27  exposure $     -803  
+2026-12-23 14:49:40,792 paper trader started: 7 bots, BTC-USD
+2026-12-23 14:49:42,264 hour 2026-12-23 07:00 UTC  BTC $47,380
+2026-12-23 14:49:42,264    all_metrics_1x   equity $   919.50  exposure $     -153  
+2026-12-23 14:49:42,264    all_metrics_2x   equity $   824.75  exposure $     -276  
+2026-12-23 14:49:42,264    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 14:49:42,264    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 14:49:42,264    oscillators_2x   equity $   760.89  exposure $       -0  
+2026-12-23 14:49:42,264    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 14:49:42,264    dist_ma20_2x     equity $   800.45  exposure $     -803  
+2026-12-23 14:49:42,293 hour 2026-12-23 08:00 UTC  BTC $47,233
+2026-12-23 14:49:42,293    all_metrics_1x   equity $   919.98  exposure $     -153  no trade
+2026-12-23 14:49:42,293    all_metrics_2x   equity $   825.61  exposure $     -276  no trade
+2026-12-23 14:49:42,293    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 14:49:42,293    trend_only_2x    equity $   925.93  exposure $       +0  no trade
+2026-12-23 14:49:42,293    oscillators_2x   equity $   760.85  exposure $     +253  OPEN LONG
+2026-12-23 14:49:42,293    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 14:49:42,293    dist_ma20_2x     equity $   802.94  exposure $     -803  no trade
+2026-12-23 14:49:42,297 hour 2026-12-23 09:00 UTC  BTC $47,111
+2026-12-23 14:49:42,297    all_metrics_1x   equity $   920.38  exposure $     -153  
+2026-12-23 14:49:42,297    all_metrics_2x   equity $   826.33  exposure $     -276  
+2026-12-23 14:49:42,297    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 14:49:42,297    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 14:49:42,298    oscillators_2x   equity $   760.19  exposure $     +253  
+2026-12-23 14:49:42,298    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 14:49:42,298    dist_ma20_2x     equity $   805.03  exposure $     -803  
+2026-12-23 14:49:42,302 hour 2026-12-23 10:00 UTC  BTC $47,149
+2026-12-23 14:49:42,302    all_metrics_1x   equity $   920.25  exposure $     -153  
+2026-12-23 14:49:42,302    all_metrics_2x   equity $   826.10  exposure $     -276  
+2026-12-23 14:49:42,302    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 14:49:42,302    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 14:49:42,302    oscillators_2x   equity $   760.40  exposure $     +253  
+2026-12-23 14:49:42,302    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 14:49:42,302    dist_ma20_2x     equity $   804.37  exposure $     -803  
+2026-12-23 14:49:42,306 hour 2026-12-23 11:00 UTC  BTC $47,177
+2026-12-23 14:49:42,306    all_metrics_1x   equity $   920.16  exposure $     -153  
+2026-12-23 14:49:42,306    all_metrics_2x   equity $   825.94  exposure $     -276  
+2026-12-23 14:49:42,306    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 14:49:42,306    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 14:49:42,306    oscillators_2x   equity $   760.55  exposure $     +253  
+2026-12-23 14:49:42,306    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 14:49:42,306    dist_ma20_2x     equity $   803.89  exposure $     -803  
+2026-12-23 14:49:42,333 hour 2026-12-23 12:00 UTC  BTC $47,192
+2026-12-23 14:49:42,333    all_metrics_1x   equity $   920.12  exposure $     -153  no trade
+2026-12-23 14:49:42,333    all_metrics_2x   equity $   825.85  exposure $     -276  no trade
+2026-12-23 14:49:42,333    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 14:49:42,334    trend_only_2x    equity $   925.93  exposure $       +0  no trade
+2026-12-23 14:49:42,334    oscillators_2x   equity $   760.57  exposure $     +507  OPEN LONG
+2026-12-23 14:49:42,334    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 14:49:42,334    dist_ma20_2x     equity $   803.64  exposure $     -803  no trade
+2026-12-23 14:49:42,337 hour 2026-12-23 13:00 UTC  BTC $46,829
+2026-12-23 14:49:42,337    all_metrics_1x   equity $   921.30  exposure $     -153  
+2026-12-23 14:49:42,337    all_metrics_2x   equity $   827.98  exposure $     -276  
+2026-12-23 14:49:42,337    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 14:49:42,338    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 14:49:42,338    oscillators_2x   equity $   756.68  exposure $     +507  
+2026-12-23 14:49:42,338    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 14:49:42,338    dist_ma20_2x     equity $   809.83  exposure $     -803  
+2026-12-23 20:34:26,032 paper trader started: 7 bots, BTC-USD
+2026-12-23 20:34:27,771 hour 2026-12-23 14:00 UTC  BTC $46,532
+2026-12-23 20:34:27,771    all_metrics_1x   equity $   922.27  exposure $     -153  
+2026-12-23 20:34:27,771    all_metrics_2x   equity $   829.72  exposure $     -276  
+2026-12-23 20:34:27,772    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 20:34:27,772    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 20:34:27,772    oscillators_2x   equity $   753.50  exposure $     +507  
+2026-12-23 20:34:27,772    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 20:34:27,772    dist_ma20_2x     equity $   814.87  exposure $     -803  
+2026-12-23 20:34:27,775 hour 2026-12-23 15:00 UTC  BTC $46,616
+2026-12-23 20:34:27,775    all_metrics_1x   equity $   922.00  exposure $     -153  
+2026-12-23 20:34:27,775    all_metrics_2x   equity $   829.23  exposure $     -276  
+2026-12-23 20:34:27,775    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 20:34:27,776    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 20:34:27,776    oscillators_2x   equity $   754.41  exposure $     +507  
+2026-12-23 20:34:27,776    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 20:34:27,776    dist_ma20_2x     equity $   813.43  exposure $     -803  
+2026-12-23 20:34:27,799 hour 2026-12-23 16:00 UTC  BTC $46,695
+2026-12-23 20:34:27,799    all_metrics_1x   equity $   921.74  exposure $     -153  no trade
+2026-12-23 20:34:27,800    all_metrics_2x   equity $   828.77  exposure $     -276  no trade
+2026-12-23 20:34:27,800    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 20:34:27,800    trend_only_2x    equity $   925.93  exposure $       +0  no trade
+2026-12-23 20:34:27,800    oscillators_2x   equity $   755.20  exposure $     +759  OPEN LONG
+2026-12-23 20:34:27,800    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 20:34:27,800    dist_ma20_2x     equity $   812.10  exposure $     -803  no trade
+2026-12-23 20:34:27,803 hour 2026-12-23 17:00 UTC  BTC $46,883
+2026-12-23 20:34:27,803    all_metrics_1x   equity $   921.13  exposure $     -153  
+2026-12-23 20:34:27,803    all_metrics_2x   equity $   827.66  exposure $     -276  
+2026-12-23 20:34:27,803    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 20:34:27,803    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 20:34:27,803    oscillators_2x   equity $   758.22  exposure $     +759  
+2026-12-23 20:34:27,803    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 20:34:27,803    dist_ma20_2x     equity $   808.91  exposure $     -803  
+2026-12-23 20:34:27,807 hour 2026-12-23 18:00 UTC  BTC $46,856
+2026-12-23 20:34:27,807    all_metrics_1x   equity $   921.21  exposure $     -153  
+2026-12-23 20:34:27,807    all_metrics_2x   equity $   827.82  exposure $     -276  
+2026-12-23 20:34:27,808    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 20:34:27,808    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 20:34:27,808    oscillators_2x   equity $   757.79  exposure $     +759  
+2026-12-23 20:34:27,808    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 20:34:27,808    dist_ma20_2x     equity $   809.36  exposure $     -803  
+2026-12-23 20:34:27,811 hour 2026-12-23 19:00 UTC  BTC $47,030
+2026-12-23 20:34:27,811    all_metrics_1x   equity $   920.64  exposure $     -153  
+2026-12-23 20:34:27,811    all_metrics_2x   equity $   826.80  exposure $     -276  
+2026-12-23 20:34:27,811    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-23 20:34:27,811    trend_only_2x    equity $   925.93  exposure $       +0  
+2026-12-23 20:34:27,811    oscillators_2x   equity $   760.60  exposure $     +759  
+2026-12-23 20:34:27,811    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-23 20:34:27,811    dist_ma20_2x     equity $   806.39  exposure $     -803  
+2026-12-24 01:20:45,763 paper trader started: 7 bots, BTC-USD
+2026-12-24 01:20:47,332 hour 2026-12-23 20:00 UTC  BTC $47,141
+2026-12-24 01:20:47,332    all_metrics_1x   equity $   920.07  exposure $     +153  OPEN LONG
+2026-12-24 01:20:47,332    all_metrics_2x   equity $   825.76  exposure $     +275  OPEN LONG
+2026-12-24 01:20:47,332    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 01:20:47,332    trend_only_2x    equity $   925.86  exposure $     +309  OPEN LONG
+2026-12-24 01:20:47,332    oscillators_2x   equity $   762.07  exposure $   +1,013  no trade
+2026-12-24 01:20:47,332    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 01:20:47,332    dist_ma20_2x     equity $   804.20  exposure $     -535  no trade
+2026-12-24 01:20:47,336 hour 2026-12-23 21:00 UTC  BTC $46,909
+2026-12-24 01:20:47,336    all_metrics_1x   equity $   919.31  exposure $     +153  
+2026-12-24 01:20:47,336    all_metrics_2x   equity $   824.41  exposure $     +275  
+2026-12-24 01:20:47,336    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 01:20:47,336    trend_only_2x    equity $   924.35  exposure $     +309  
+2026-12-24 01:20:47,336    oscillators_2x   equity $   757.09  exposure $   +1,013  
+2026-12-24 01:20:47,336    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 01:20:47,336    dist_ma20_2x     equity $   806.82  exposure $     -535  
+2026-12-24 01:20:47,339 hour 2026-12-23 22:00 UTC  BTC $47,003
+2026-12-24 01:20:47,340    all_metrics_1x   equity $   919.62  exposure $     +153  
+2026-12-24 01:20:47,340    all_metrics_2x   equity $   824.96  exposure $     +275  
+2026-12-24 01:20:47,340    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 01:20:47,340    trend_only_2x    equity $   924.97  exposure $     +309  
+2026-12-24 01:20:47,340    oscillators_2x   equity $   759.12  exposure $   +1,013  
+2026-12-24 01:20:47,340    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 01:20:47,340    dist_ma20_2x     equity $   805.75  exposure $     -535  
+2026-12-24 01:20:47,343 hour 2026-12-23 23:00 UTC  BTC $47,003
+2026-12-24 01:20:47,343    all_metrics_1x   equity $   919.62  exposure $     +153  
+2026-12-24 01:20:47,343    all_metrics_2x   equity $   824.96  exposure $     +275  
+2026-12-24 01:20:47,343    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 01:20:47,343    trend_only_2x    equity $   924.96  exposure $     +309  
+2026-12-24 01:20:47,343    oscillators_2x   equity $   759.11  exposure $   +1,013  
+2026-12-24 01:20:47,343    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 01:20:47,343    dist_ma20_2x     equity $   805.75  exposure $     -535  
+2026-12-24 01:20:47,366 hour 2026-12-24 00:00 UTC  BTC $46,965
+2026-12-24 01:20:47,366    all_metrics_1x   equity $   919.47  exposure $     +307  OPEN LONG
+2026-12-24 01:20:47,366    all_metrics_2x   equity $   824.69  exposure $     +550  OPEN LONG
+2026-12-24 01:20:47,366    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 01:20:47,366    trend_only_2x    equity $   924.65  exposure $     +617  OPEN LONG
+2026-12-24 01:20:47,366    oscillators_2x   equity $   758.25  exposure $   +1,265  OPEN LONG
+2026-12-24 01:20:47,366    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 01:20:47,366    dist_ma20_2x     equity $   805.86  exposure $     -268  no trade
+2026-12-24 08:41:38,207 paper trader started: 7 bots, BTC-USD
+2026-12-24 08:41:39,792 hour 2026-12-24 01:00 UTC  BTC $47,053
+2026-12-24 08:41:39,792    all_metrics_1x   equity $   920.04  exposure $     +307  
+2026-12-24 08:41:39,792    all_metrics_2x   equity $   825.71  exposure $     +550  
+2026-12-24 08:41:39,792    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 08:41:39,792    trend_only_2x    equity $   925.81  exposure $     +617  
+2026-12-24 08:41:39,792    oscillators_2x   equity $   760.61  exposure $   +1,265  
+2026-12-24 08:41:39,793    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 08:41:39,793    dist_ma20_2x     equity $   805.36  exposure $     -268  
+2026-12-24 08:41:39,796 hour 2026-12-24 02:00 UTC  BTC $47,117
+2026-12-24 08:41:39,796    all_metrics_1x   equity $   920.46  exposure $     +307  
+2026-12-24 08:41:39,796    all_metrics_2x   equity $   826.46  exposure $     +550  
+2026-12-24 08:41:39,796    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 08:41:39,796    trend_only_2x    equity $   926.64  exposure $     +617  
+2026-12-24 08:41:39,796    oscillators_2x   equity $   762.33  exposure $   +1,265  
+2026-12-24 08:41:39,796    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 08:41:39,796    dist_ma20_2x     equity $   805.00  exposure $     -268  
+2026-12-24 08:41:39,799 hour 2026-12-24 03:00 UTC  BTC $47,108
+2026-12-24 08:41:39,799    all_metrics_1x   equity $   920.40  exposure $     +307  
+2026-12-24 08:41:39,799    all_metrics_2x   equity $   826.36  exposure $     +550  
+2026-12-24 08:41:39,799    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 08:41:39,799    trend_only_2x    equity $   926.53  exposure $     +617  
+2026-12-24 08:41:39,799    oscillators_2x   equity $   762.10  exposure $   +1,265  
+2026-12-24 08:41:39,799    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 08:41:39,799    dist_ma20_2x     equity $   805.05  exposure $     -268  
+2026-12-24 08:41:39,817 hour 2026-12-24 04:00 UTC  BTC $47,142
+2026-12-24 08:41:39,817    all_metrics_1x   equity $   920.62  exposure $     +307  no trade
+2026-12-24 08:41:39,817    all_metrics_2x   equity $   826.76  exposure $     +550  no trade
+2026-12-24 08:41:39,817    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 08:41:39,817    trend_only_2x    equity $   926.97  exposure $     +617  no trade
+2026-12-24 08:41:39,817    oscillators_2x   equity $   762.71  exposure $   +1,012  no trade
+2026-12-24 08:41:39,817    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 08:41:39,817    dist_ma20_2x     equity $   804.53  exposure $       +0  no trade
+2026-12-24 08:41:39,823 hour 2026-12-24 05:00 UTC  BTC $47,688
+2026-12-24 08:41:39,823    all_metrics_1x   equity $   924.18  exposure $     +307  
+2026-12-24 08:41:39,823    all_metrics_2x   equity $   833.14  exposure $     +550  
+2026-12-24 08:41:39,823    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 08:41:39,823    trend_only_2x    equity $   934.13  exposure $     +617  
+2026-12-24 08:41:39,823    oscillators_2x   equity $   774.45  exposure $   +1,012  
+2026-12-24 08:41:39,823    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 08:41:39,823    dist_ma20_2x     equity $   804.53  exposure $       +0  
+2026-12-24 08:41:39,825 hour 2026-12-24 06:00 UTC  BTC $47,565
+2026-12-24 08:41:39,826    all_metrics_1x   equity $   923.38  exposure $     +307  
+2026-12-24 08:41:39,826    all_metrics_2x   equity $   831.70  exposure $     +550  
+2026-12-24 08:41:39,826    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 08:41:39,826    trend_only_2x    equity $   932.52  exposure $     +617  
+2026-12-24 08:41:39,826    oscillators_2x   equity $   771.81  exposure $   +1,012  
+2026-12-24 08:41:39,826    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 08:41:39,826    dist_ma20_2x     equity $   804.53  exposure $       +0  
+2026-12-24 08:41:39,828 hour 2026-12-24 07:00 UTC  BTC $47,762
+2026-12-24 08:41:39,828    all_metrics_1x   equity $   924.66  exposure $     +307  
+2026-12-24 08:41:39,828    all_metrics_2x   equity $   834.00  exposure $     +550  
+2026-12-24 08:41:39,828    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 08:41:39,828    trend_only_2x    equity $   935.09  exposure $     +617  
+2026-12-24 08:41:39,828    oscillators_2x   equity $   776.03  exposure $   +1,012  
+2026-12-24 08:41:39,828    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 08:41:39,828    dist_ma20_2x     equity $   804.53  exposure $       +0  
+2026-12-24 16:21:36,495 paper trader started: 7 bots, BTC-USD
+2026-12-24 16:21:38,360 hour 2026-12-24 08:00 UTC  BTC $48,030
+2026-12-24 16:21:38,360    all_metrics_1x   equity $   926.37  exposure $     +461  OPEN LONG
+2026-12-24 16:21:38,360    all_metrics_2x   equity $   837.08  exposure $     +829  OPEN LONG
+2026-12-24 16:21:38,360    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,360    trend_only_2x    equity $   938.61  exposure $     +617  no trade
+2026-12-24 16:21:38,360    oscillators_2x   equity $   781.49  exposure $     +758  no trade
+2026-12-24 16:21:38,360    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,360    dist_ma20_2x     equity $   804.48  exposure $     -268  OPEN SHORT
+2026-12-24 16:21:38,363 hour 2026-12-24 09:00 UTC  BTC $48,197
+2026-12-24 16:21:38,363    all_metrics_1x   equity $   928.00  exposure $     +461  
+2026-12-24 16:21:38,363    all_metrics_2x   equity $   840.00  exposure $     +829  
+2026-12-24 16:21:38,363    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,363    trend_only_2x    equity $   940.80  exposure $     +617  
+2026-12-24 16:21:38,363    oscillators_2x   equity $   784.19  exposure $     +758  
+2026-12-24 16:21:38,363    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,363    dist_ma20_2x     equity $   803.55  exposure $     -268  
+2026-12-24 16:21:38,366 hour 2026-12-24 10:00 UTC  BTC $48,183
+2026-12-24 16:21:38,366    all_metrics_1x   equity $   927.86  exposure $     +461  
+2026-12-24 16:21:38,366    all_metrics_2x   equity $   839.75  exposure $     +829  
+2026-12-24 16:21:38,366    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,366    trend_only_2x    equity $   940.61  exposure $     +617  
+2026-12-24 16:21:38,366    oscillators_2x   equity $   783.96  exposure $     +758  
+2026-12-24 16:21:38,366    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,366    dist_ma20_2x     equity $   803.63  exposure $     -268  
+2026-12-24 16:21:38,369 hour 2026-12-24 11:00 UTC  BTC $48,274
+2026-12-24 16:21:38,369    all_metrics_1x   equity $   928.74  exposure $     +461  
+2026-12-24 16:21:38,369    all_metrics_2x   equity $   841.34  exposure $     +829  
+2026-12-24 16:21:38,369    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,369    trend_only_2x    equity $   941.81  exposure $     +617  
+2026-12-24 16:21:38,369    oscillators_2x   equity $   785.43  exposure $     +758  
+2026-12-24 16:21:38,369    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,369    dist_ma20_2x     equity $   803.12  exposure $     -268  
+2026-12-24 16:21:38,389 hour 2026-12-24 12:00 UTC  BTC $48,454
+2026-12-24 16:21:38,389    all_metrics_1x   equity $   930.46  exposure $     +616  OPEN LONG
+2026-12-24 16:21:38,389    all_metrics_2x   equity $   844.43  exposure $   +1,111  OPEN LONG
+2026-12-24 16:21:38,389    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,389    trend_only_2x    equity $   944.16  exposure $     +617  no trade
+2026-12-24 16:21:38,389    oscillators_2x   equity $   787.97  exposure $     +767  OPEN LONG
+2026-12-24 16:21:38,389    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,389    dist_ma20_2x     equity $   802.06  exposure $     -536  OPEN SHORT
+2026-12-24 16:21:38,391 hour 2026-12-24 13:00 UTC  BTC $48,530
+2026-12-24 16:21:38,391    all_metrics_1x   equity $   931.45  exposure $     +616  
+2026-12-24 16:21:38,391    all_metrics_2x   equity $   846.21  exposure $   +1,111  
+2026-12-24 16:21:38,391    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,391    trend_only_2x    equity $   945.16  exposure $     +617  
+2026-12-24 16:21:38,391    oscillators_2x   equity $   789.20  exposure $     +767  
+2026-12-24 16:21:38,391    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,391    dist_ma20_2x     equity $   801.22  exposure $     -536  
+2026-12-24 16:21:38,394 hour 2026-12-24 14:00 UTC  BTC $49,008
+2026-12-24 16:21:38,394    all_metrics_1x   equity $   937.63  exposure $     +616  
+2026-12-24 16:21:38,394    all_metrics_2x   equity $   857.35  exposure $   +1,111  
+2026-12-24 16:21:38,394    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,394    trend_only_2x    equity $   951.43  exposure $     +617  
+2026-12-24 16:21:38,394    oscillators_2x   equity $   796.95  exposure $     +767  
+2026-12-24 16:21:38,394    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,394    dist_ma20_2x     equity $   795.90  exposure $     -536  
+2026-12-24 16:21:38,396 hour 2026-12-24 15:00 UTC  BTC $49,348
+2026-12-24 16:21:38,396    all_metrics_1x   equity $   942.02  exposure $     +616  
+2026-12-24 16:21:38,396    all_metrics_2x   equity $   865.27  exposure $   +1,111  
+2026-12-24 16:21:38,396    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 16:21:38,397    trend_only_2x    equity $   955.88  exposure $     +617  
+2026-12-24 16:21:38,397    oscillators_2x   equity $   802.45  exposure $     +767  
+2026-12-24 16:21:38,397    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 16:21:38,397    dist_ma20_2x     equity $   792.13  exposure $     -536  
+2026-12-24 21:56:36,053 paper trader started: 7 bots, BTC-USD
+2026-12-24 21:56:37,759 hour 2026-12-24 16:00 UTC  BTC $49,763
+2026-12-24 21:56:37,759    all_metrics_1x   equity $   947.36  exposure $     +774  OPEN LONG
+2026-12-24 21:56:37,759    all_metrics_2x   equity $   874.89  exposure $   +1,402  OPEN LONG
+2026-12-24 21:56:37,759    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 21:56:37,759    trend_only_2x    equity $   961.32  exposure $     +617  no trade
+2026-12-24 21:56:37,760    oscillators_2x   equity $   808.80  exposure $     +785  OPEN LONG
+2026-12-24 21:56:37,760    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 21:56:37,760    dist_ma20_2x     equity $   787.47  exposure $     -798  OPEN SHORT
+2026-12-24 21:56:37,764 hour 2026-12-24 17:00 UTC  BTC $49,582
+2026-12-24 21:56:37,764    all_metrics_1x   equity $   944.45  exposure $     +774  
+2026-12-24 21:56:37,764    all_metrics_2x   equity $   869.61  exposure $   +1,402  
+2026-12-24 21:56:37,764    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 21:56:37,764    trend_only_2x    equity $   958.95  exposure $     +617  
+2026-12-24 21:56:37,764    oscillators_2x   equity $   805.87  exposure $     +785  
+2026-12-24 21:56:37,764    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 21:56:37,764    dist_ma20_2x     equity $   790.43  exposure $     -798  
+2026-12-24 21:56:37,769 hour 2026-12-24 18:00 UTC  BTC $48,659
+2026-12-24 21:56:37,769    all_metrics_1x   equity $   929.59  exposure $     +774  
+2026-12-24 21:56:37,769    all_metrics_2x   equity $   842.71  exposure $   +1,402  
+2026-12-24 21:56:37,769    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 21:56:37,769    trend_only_2x    equity $   946.86  exposure $     +617  
+2026-12-24 21:56:37,769    oscillators_2x   equity $   790.91  exposure $     +785  
+2026-12-24 21:56:37,769    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 21:56:37,769    dist_ma20_2x     equity $   805.54  exposure $     -798  
+2026-12-24 21:56:37,773 hour 2026-12-24 19:00 UTC  BTC $48,333
+2026-12-24 21:56:37,773    all_metrics_1x   equity $   924.33  exposure $     +774  
+2026-12-24 21:56:37,773    all_metrics_2x   equity $   833.18  exposure $   +1,402  
+2026-12-24 21:56:37,773    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 21:56:37,773    trend_only_2x    equity $   942.58  exposure $     +617  
+2026-12-24 21:56:37,773    oscillators_2x   equity $   785.61  exposure $     +785  
+2026-12-24 21:56:37,774    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 21:56:37,774    dist_ma20_2x     equity $   810.89  exposure $     -798  
+2026-12-24 21:56:37,808 hour 2026-12-24 20:00 UTC  BTC $48,567
+2026-12-24 21:56:37,808    all_metrics_1x   equity $   927.91  exposure $     +621  no trade
+2026-12-24 21:56:37,808    all_metrics_2x   equity $   839.67  exposure $   +1,127  no trade
+2026-12-24 21:56:37,808    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-24 21:56:37,809    trend_only_2x    equity $   945.27  exposure $     +308  no trade
+2026-12-24 21:56:37,809    oscillators_2x   equity $   789.35  exposure $   +1,048  OPEN LONG
+2026-12-24 21:56:37,809    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-24 21:56:37,809    dist_ma20_2x     equity $   807.06  exposure $     -798  no trade
+2026-12-25 02:24:30,852 paper trader started: 7 bots, BTC-USD
+2026-12-25 02:24:32,675 hour 2026-12-24 21:00 UTC  BTC $48,568
+2026-12-25 02:24:32,675    all_metrics_1x   equity $   927.93  exposure $     +621  
+2026-12-25 02:24:32,675    all_metrics_2x   equity $   839.70  exposure $   +1,127  
+2026-12-25 02:24:32,675    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 02:24:32,675    trend_only_2x    equity $   945.28  exposure $     +308  
+2026-12-25 02:24:32,675    oscillators_2x   equity $   789.38  exposure $   +1,048  
+2026-12-25 02:24:32,675    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 02:24:32,675    dist_ma20_2x     equity $   807.04  exposure $     -798  
+2026-12-25 02:24:32,678 hour 2026-12-24 22:00 UTC  BTC $49,024
+2026-12-25 02:24:32,678    all_metrics_1x   equity $   933.79  exposure $     +621  
+2026-12-25 02:24:32,678    all_metrics_2x   equity $   850.34  exposure $   +1,127  
+2026-12-25 02:24:32,678    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 02:24:32,678    trend_only_2x    equity $   948.27  exposure $     +308  
+2026-12-25 02:24:32,678    oscillators_2x   equity $   799.24  exposure $   +1,048  
+2026-12-25 02:24:32,678    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 02:24:32,678    dist_ma20_2x     equity $   799.57  exposure $     -798  
+2026-12-25 02:24:32,681 hour 2026-12-24 23:00 UTC  BTC $49,181
+2026-12-25 02:24:32,681    all_metrics_1x   equity $   935.81  exposure $     +621  
+2026-12-25 02:24:32,681    all_metrics_2x   equity $   854.01  exposure $   +1,127  
+2026-12-25 02:24:32,681    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 02:24:32,681    trend_only_2x    equity $   949.30  exposure $     +308  
+2026-12-25 02:24:32,681    oscillators_2x   equity $   802.65  exposure $   +1,048  
+2026-12-25 02:24:32,681    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 02:24:32,681    dist_ma20_2x     equity $   796.99  exposure $     -798  
+2026-12-25 02:24:32,699 hour 2026-12-25 00:00 UTC  BTC $49,311
+2026-12-25 02:24:32,699    all_metrics_1x   equity $   937.29  exposure $     +467  no trade
+2026-12-25 02:24:32,699    all_metrics_2x   equity $   856.69  exposure $     +852  no trade
+2026-12-25 02:24:32,699    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 02:24:32,699    trend_only_2x    equity $   949.77  exposure $       +0  no trade
+2026-12-25 02:24:32,699    oscillators_2x   equity $   805.14  exposure $     +795  no trade
+2026-12-25 02:24:32,700    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 02:24:32,700    dist_ma20_2x     equity $   794.87  exposure $     -798  no trade
+2026-12-25 02:24:32,702 hour 2026-12-25 01:00 UTC  BTC $49,522
+2026-12-25 02:24:32,702    all_metrics_1x   equity $   939.31  exposure $     +467  
+2026-12-25 02:24:32,702    all_metrics_2x   equity $   860.38  exposure $     +852  
+2026-12-25 02:24:32,702    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 02:24:32,702    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 02:24:32,702    oscillators_2x   equity $   808.57  exposure $     +795  
+2026-12-25 02:24:32,702    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 02:24:32,702    dist_ma20_2x     equity $   791.41  exposure $     -798  
+2026-12-25 10:15:09,081 paper trader started: 7 bots, BTC-USD
+2026-12-25 10:15:10,511 hour 2026-12-25 02:00 UTC  BTC $49,338
+2026-12-25 10:15:10,511    all_metrics_1x   equity $   937.55  exposure $     +467  
+2026-12-25 10:15:10,511    all_metrics_2x   equity $   857.17  exposure $     +852  
+2026-12-25 10:15:10,511    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,511    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 10:15:10,511    oscillators_2x   equity $   805.58  exposure $     +795  
+2026-12-25 10:15:10,512    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,512    dist_ma20_2x     equity $   794.43  exposure $     -798  
+2026-12-25 10:15:10,515 hour 2026-12-25 03:00 UTC  BTC $49,341
+2026-12-25 10:15:10,516    all_metrics_1x   equity $   937.57  exposure $     +467  
+2026-12-25 10:15:10,516    all_metrics_2x   equity $   857.21  exposure $     +852  
+2026-12-25 10:15:10,516    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,516    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 10:15:10,516    oscillators_2x   equity $   805.62  exposure $     +795  
+2026-12-25 10:15:10,516    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,516    dist_ma20_2x     equity $   794.39  exposure $     -798  
+2026-12-25 10:15:10,539 hour 2026-12-25 04:00 UTC  BTC $49,322
+2026-12-25 10:15:10,539    all_metrics_1x   equity $   937.39  exposure $     +467  no trade
+2026-12-25 10:15:10,539    all_metrics_2x   equity $   856.88  exposure $     +852  no trade
+2026-12-25 10:15:10,539    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,539    trend_only_2x    equity $   949.77  exposure $       +0  no trade
+2026-12-25 10:15:10,539    oscillators_2x   equity $   805.31  exposure $     +795  no trade
+2026-12-25 10:15:10,539    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,539    dist_ma20_2x     equity $   794.70  exposure $     -798  no trade
+2026-12-25 10:15:10,543 hour 2026-12-25 05:00 UTC  BTC $49,665
+2026-12-25 10:15:10,543    all_metrics_1x   equity $   940.68  exposure $     +467  
+2026-12-25 10:15:10,543    all_metrics_2x   equity $   862.88  exposure $     +852  
+2026-12-25 10:15:10,543    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,543    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 10:15:10,543    oscillators_2x   equity $   810.89  exposure $     +795  
+2026-12-25 10:15:10,544    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,544    dist_ma20_2x     equity $   789.07  exposure $     -798  
+2026-12-25 10:15:10,547 hour 2026-12-25 06:00 UTC  BTC $49,711
+2026-12-25 10:15:10,547    all_metrics_1x   equity $   941.12  exposure $     +467  
+2026-12-25 10:15:10,547    all_metrics_2x   equity $   863.68  exposure $     +852  
+2026-12-25 10:15:10,547    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,547    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 10:15:10,547    oscillators_2x   equity $   811.64  exposure $     +795  
+2026-12-25 10:15:10,547    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,547    dist_ma20_2x     equity $   788.32  exposure $     -798  
+2026-12-25 10:15:10,550 hour 2026-12-25 07:00 UTC  BTC $49,806
+2026-12-25 10:15:10,550    all_metrics_1x   equity $   942.03  exposure $     +467  
+2026-12-25 10:15:10,550    all_metrics_2x   equity $   865.33  exposure $     +852  
+2026-12-25 10:15:10,550    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,550    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 10:15:10,550    oscillators_2x   equity $   813.18  exposure $     +795  
+2026-12-25 10:15:10,550    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,550    dist_ma20_2x     equity $   786.77  exposure $     -798  
+2026-12-25 10:15:10,573 hour 2026-12-25 08:00 UTC  BTC $50,040
+2026-12-25 10:15:10,573    all_metrics_1x   equity $   944.06  exposure $     +470  OPEN LONG
+2026-12-25 10:15:10,573    all_metrics_2x   equity $   869.04  exposure $     +863  OPEN LONG
+2026-12-25 10:15:10,573    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,573    trend_only_2x    equity $   949.77  exposure $       +0  no trade
+2026-12-25 10:15:10,573    oscillators_2x   equity $   817.00  exposure $     +795  no trade
+2026-12-25 10:15:10,573    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,573    dist_ma20_2x     equity $   782.59  exposure $     -530  no trade
+2026-12-25 10:15:10,576 hour 2026-12-25 09:00 UTC  BTC $50,343
+2026-12-25 10:15:10,576    all_metrics_1x   equity $   946.93  exposure $     +470  
+2026-12-25 10:15:10,576    all_metrics_2x   equity $   874.32  exposure $     +863  
+2026-12-25 10:15:10,576    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 10:15:10,576    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 10:15:10,576    oscillators_2x   equity $   821.91  exposure $     +795  
+2026-12-25 10:15:10,576    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 10:15:10,576    dist_ma20_2x     equity $   779.33  exposure $     -530  
+2026-12-25 17:38:14,567 paper trader started: 7 bots, BTC-USD
+2026-12-25 17:38:16,021 hour 2026-12-25 10:00 UTC  BTC $50,393
+2026-12-25 17:38:16,021    all_metrics_1x   equity $   947.42  exposure $     +470  
+2026-12-25 17:38:16,021    all_metrics_2x   equity $   875.20  exposure $     +863  
+2026-12-25 17:38:16,021    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 17:38:16,021    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 17:38:16,021    oscillators_2x   equity $   822.73  exposure $     +795  
+2026-12-25 17:38:16,021    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 17:38:16,021    dist_ma20_2x     equity $   778.78  exposure $     -530  
+2026-12-25 17:38:16,025 hour 2026-12-25 11:00 UTC  BTC $50,312
+2026-12-25 17:38:16,025    all_metrics_1x   equity $   946.64  exposure $     +470  
+2026-12-25 17:38:16,025    all_metrics_2x   equity $   873.77  exposure $     +863  
+2026-12-25 17:38:16,025    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 17:38:16,025    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 17:38:16,025    oscillators_2x   equity $   821.40  exposure $     +795  
+2026-12-25 17:38:16,025    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 17:38:16,025    dist_ma20_2x     equity $   779.67  exposure $     -530  
+2026-12-25 17:38:16,046 hour 2026-12-25 12:00 UTC  BTC $50,244
+2026-12-25 17:38:16,046    all_metrics_1x   equity $   945.78  exposure $     +473  OPEN LONG
+2026-12-25 17:38:16,046    all_metrics_2x   equity $   872.19  exposure $     +872  OPEN LONG
+2026-12-25 17:38:16,046    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 17:38:16,046    trend_only_2x    equity $   949.77  exposure $       +0  no trade
+2026-12-25 17:38:16,046    oscillators_2x   equity $   819.93  exposure $     +806  OPEN LONG
+2026-12-25 17:38:16,046    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 17:38:16,046    dist_ma20_2x     equity $   780.06  exposure $     -263  no trade
+2026-12-25 17:38:16,049 hour 2026-12-25 13:00 UTC  BTC $49,743
+2026-12-25 17:38:16,049    all_metrics_1x   equity $   941.04  exposure $     +473  
+2026-12-25 17:38:16,049    all_metrics_2x   equity $   863.46  exposure $     +872  
+2026-12-25 17:38:16,049    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 17:38:16,049    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 17:38:16,049    oscillators_2x   equity $   811.78  exposure $     +806  
+2026-12-25 17:38:16,049    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 17:38:16,049    dist_ma20_2x     equity $   782.71  exposure $     -263  
+2026-12-25 17:38:16,051 hour 2026-12-25 14:00 UTC  BTC $49,449
+2026-12-25 17:38:16,051    all_metrics_1x   equity $   938.26  exposure $     +473  
+2026-12-25 17:38:16,052    all_metrics_2x   equity $   858.33  exposure $     +872  
+2026-12-25 17:38:16,052    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 17:38:16,052    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 17:38:16,052    oscillators_2x   equity $   806.99  exposure $     +806  
+2026-12-25 17:38:16,052    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 17:38:16,052    dist_ma20_2x     equity $   784.26  exposure $     -263  
+2026-12-25 17:38:16,054 hour 2026-12-25 15:00 UTC  BTC $49,434
+2026-12-25 17:38:16,054    all_metrics_1x   equity $   938.12  exposure $     +473  
+2026-12-25 17:38:16,054    all_metrics_2x   equity $   858.07  exposure $     +872  
+2026-12-25 17:38:16,054    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 17:38:16,054    trend_only_2x    equity $   949.77  exposure $       +0  
+2026-12-25 17:38:16,054    oscillators_2x   equity $   806.75  exposure $     +806  
+2026-12-25 17:38:16,054    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 17:38:16,054    dist_ma20_2x     equity $   784.34  exposure $     -263  
+2026-12-25 17:38:16,073 hour 2026-12-25 16:00 UTC  BTC $49,513
+2026-12-25 17:38:16,073    all_metrics_1x   equity $   938.67  exposure $     +315  no trade
+2026-12-25 17:38:16,073    all_metrics_2x   equity $   859.10  exposure $     +580  no trade
+2026-12-25 17:38:16,073    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 17:38:16,073    trend_only_2x    equity $   949.71  exposure $     +317  OPEN LONG
+2026-12-25 17:38:16,073    oscillators_2x   equity $   807.71  exposure $     +536  no trade
+2026-12-25 17:38:16,073    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 17:38:16,073    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-25 22:44:24,711 paper trader started: 7 bots, BTC-USD
+2026-12-25 22:44:26,251 hour 2026-12-25 17:00 UTC  BTC $49,373
+2026-12-25 22:44:26,251    all_metrics_1x   equity $   937.79  exposure $     +315  
+2026-12-25 22:44:26,251    all_metrics_2x   equity $   857.47  exposure $     +580  
+2026-12-25 22:44:26,251    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 22:44:26,251    trend_only_2x    equity $   948.81  exposure $     +317  
+2026-12-25 22:44:26,251    oscillators_2x   equity $   806.19  exposure $     +536  
+2026-12-25 22:44:26,251    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 22:44:26,251    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-25 22:44:26,255 hour 2026-12-25 18:00 UTC  BTC $49,460
+2026-12-25 22:44:26,255    all_metrics_1x   equity $   938.34  exposure $     +315  
+2026-12-25 22:44:26,255    all_metrics_2x   equity $   858.48  exposure $     +580  
+2026-12-25 22:44:26,255    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 22:44:26,255    trend_only_2x    equity $   949.37  exposure $     +317  
+2026-12-25 22:44:26,255    oscillators_2x   equity $   807.13  exposure $     +536  
+2026-12-25 22:44:26,255    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 22:44:26,255    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-25 22:44:26,259 hour 2026-12-25 19:00 UTC  BTC $49,425
+2026-12-25 22:44:26,259    all_metrics_1x   equity $   938.12  exposure $     +315  
+2026-12-25 22:44:26,259    all_metrics_2x   equity $   858.07  exposure $     +580  
+2026-12-25 22:44:26,259    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 22:44:26,259    trend_only_2x    equity $   949.14  exposure $     +317  
+2026-12-25 22:44:26,259    oscillators_2x   equity $   806.75  exposure $     +536  
+2026-12-25 22:44:26,259    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 22:44:26,259    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-25 22:44:26,284 hour 2026-12-25 20:00 UTC  BTC $49,365
+2026-12-25 22:44:26,284    all_metrics_1x   equity $   937.75  exposure $     +315  no trade
+2026-12-25 22:44:26,284    all_metrics_2x   equity $   857.39  exposure $     +580  no trade
+2026-12-25 22:44:26,284    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 22:44:26,284    trend_only_2x    equity $   948.77  exposure $     +317  no trade
+2026-12-25 22:44:26,284    oscillators_2x   equity $   805.79  exposure $     +273  no trade
+2026-12-25 22:44:26,284    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 22:44:26,284    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-25 22:44:26,287 hour 2026-12-25 21:00 UTC  BTC $49,781
+2026-12-25 22:44:26,287    all_metrics_1x   equity $   940.36  exposure $     +315  
+2026-12-25 22:44:26,287    all_metrics_2x   equity $   862.20  exposure $     +580  
+2026-12-25 22:44:26,287    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-25 22:44:26,287    trend_only_2x    equity $   951.42  exposure $     +317  
+2026-12-25 22:44:26,287    oscillators_2x   equity $   808.05  exposure $     +273  
+2026-12-25 22:44:26,287    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-25 22:44:26,288    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 02:53:41,432 paper trader started: 7 bots, BTC-USD
+2026-12-26 02:53:42,913 hour 2026-12-25 22:00 UTC  BTC $49,900
+2026-12-26 02:53:42,913    all_metrics_1x   equity $   941.10  exposure $     +315  
+2026-12-26 02:53:42,913    all_metrics_2x   equity $   863.57  exposure $     +580  
+2026-12-26 02:53:42,913    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 02:53:42,913    trend_only_2x    equity $   952.18  exposure $     +317  
+2026-12-26 02:53:42,913    oscillators_2x   equity $   808.70  exposure $     +273  
+2026-12-26 02:53:42,913    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 02:53:42,913    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 02:53:42,917 hour 2026-12-25 23:00 UTC  BTC $49,873
+2026-12-26 02:53:42,917    all_metrics_1x   equity $   940.94  exposure $     +315  
+2026-12-26 02:53:42,917    all_metrics_2x   equity $   863.27  exposure $     +580  
+2026-12-26 02:53:42,917    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 02:53:42,917    trend_only_2x    equity $   952.01  exposure $     +317  
+2026-12-26 02:53:42,917    oscillators_2x   equity $   808.55  exposure $     +273  
+2026-12-26 02:53:42,917    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 02:53:42,917    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 02:53:42,939 hour 2026-12-26 00:00 UTC  BTC $49,878
+2026-12-26 02:53:42,940    all_metrics_1x   equity $   940.97  exposure $     +315  no trade
+2026-12-26 02:53:42,940    all_metrics_2x   equity $   863.32  exposure $     +580  no trade
+2026-12-26 02:53:42,940    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 02:53:42,940    trend_only_2x    equity $   952.04  exposure $     +317  no trade
+2026-12-26 02:53:42,940    oscillators_2x   equity $   808.58  exposure $     +273  no trade
+2026-12-26 02:53:42,940    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 02:53:42,940    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-26 02:53:42,943 hour 2026-12-26 01:00 UTC  BTC $49,972
+2026-12-26 02:53:42,944    all_metrics_1x   equity $   941.55  exposure $     +315  
+2026-12-26 02:53:42,944    all_metrics_2x   equity $   864.40  exposure $     +580  
+2026-12-26 02:53:42,944    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 02:53:42,944    trend_only_2x    equity $   952.64  exposure $     +317  
+2026-12-26 02:53:42,944    oscillators_2x   equity $   809.09  exposure $     +273  
+2026-12-26 02:53:42,944    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 02:53:42,944    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 09:43:27,255 paper trader started: 7 bots, BTC-USD
+2026-12-26 09:43:28,570 hour 2026-12-26 02:00 UTC  BTC $49,495
+2026-12-26 09:43:28,571    all_metrics_1x   equity $   938.56  exposure $     +315  
+2026-12-26 09:43:28,571    all_metrics_2x   equity $   858.89  exposure $     +580  
+2026-12-26 09:43:28,571    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 09:43:28,571    trend_only_2x    equity $   949.60  exposure $     +317  
+2026-12-26 09:43:28,571    oscillators_2x   equity $   806.50  exposure $     +273  
+2026-12-26 09:43:28,571    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 09:43:28,571    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 09:43:28,576 hour 2026-12-26 03:00 UTC  BTC $48,982
+2026-12-26 09:43:28,576    all_metrics_1x   equity $   935.34  exposure $     +315  
+2026-12-26 09:43:28,576    all_metrics_2x   equity $   852.95  exposure $     +580  
+2026-12-26 09:43:28,576    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 09:43:28,576    trend_only_2x    equity $   946.31  exposure $     +317  
+2026-12-26 09:43:28,576    oscillators_2x   equity $   803.70  exposure $     +273  
+2026-12-26 09:43:28,576    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 09:43:28,576    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 09:43:28,614 hour 2026-12-26 04:00 UTC  BTC $49,048
+2026-12-26 09:43:28,614    all_metrics_1x   equity $   935.75  exposure $     +315  no trade
+2026-12-26 09:43:28,614    all_metrics_2x   equity $   853.71  exposure $     +580  no trade
+2026-12-26 09:43:28,614    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 09:43:28,614    trend_only_2x    equity $   946.73  exposure $     +317  no trade
+2026-12-26 09:43:28,614    oscillators_2x   equity $   804.06  exposure $     +273  no trade
+2026-12-26 09:43:28,615    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 09:43:28,615    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-26 09:43:28,619 hour 2026-12-26 05:00 UTC  BTC $48,966
+2026-12-26 09:43:28,619    all_metrics_1x   equity $   935.24  exposure $     +315  
+2026-12-26 09:43:28,619    all_metrics_2x   equity $   852.76  exposure $     +580  
+2026-12-26 09:43:28,619    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 09:43:28,619    trend_only_2x    equity $   946.21  exposure $     +317  
+2026-12-26 09:43:28,619    oscillators_2x   equity $   803.62  exposure $     +273  
+2026-12-26 09:43:28,619    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 09:43:28,620    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 09:43:28,624 hour 2026-12-26 06:00 UTC  BTC $48,930
+2026-12-26 09:43:28,624    all_metrics_1x   equity $   935.01  exposure $     +315  
+2026-12-26 09:43:28,624    all_metrics_2x   equity $   852.35  exposure $     +580  
+2026-12-26 09:43:28,624    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 09:43:28,624    trend_only_2x    equity $   945.98  exposure $     +317  
+2026-12-26 09:43:28,624    oscillators_2x   equity $   803.42  exposure $     +273  
+2026-12-26 09:43:28,625    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 09:43:28,625    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 09:43:28,629 hour 2026-12-26 07:00 UTC  BTC $49,187
+2026-12-26 09:43:28,629    all_metrics_1x   equity $   936.62  exposure $     +315  
+2026-12-26 09:43:28,629    all_metrics_2x   equity $   855.32  exposure $     +580  
+2026-12-26 09:43:28,629    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 09:43:28,629    trend_only_2x    equity $   947.62  exposure $     +317  
+2026-12-26 09:43:28,629    oscillators_2x   equity $   804.82  exposure $     +273  
+2026-12-26 09:43:28,629    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 09:43:28,629    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 09:43:28,667 hour 2026-12-26 08:00 UTC  BTC $49,098
+2026-12-26 09:43:28,667    all_metrics_1x   equity $   935.88  exposure $     +158  no trade
+2026-12-26 09:43:28,667    all_metrics_2x   equity $   853.95  exposure $     +291  no trade
+2026-12-26 09:43:28,667    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 09:43:28,667    trend_only_2x    equity $   947.05  exposure $     +317  no trade
+2026-12-26 09:43:28,667    oscillators_2x   equity $   804.33  exposure $     +273  no trade
+2026-12-26 09:43:28,667    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 09:43:28,667    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-26 16:14:53,904 paper trader started: 7 bots, BTC-USD
+2026-12-26 16:14:55,304 hour 2026-12-26 09:00 UTC  BTC $48,796
+2026-12-26 16:14:55,304    all_metrics_1x   equity $   934.93  exposure $     +158  
+2026-12-26 16:14:55,304    all_metrics_2x   equity $   852.20  exposure $     +291  
+2026-12-26 16:14:55,304    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 16:14:55,305    trend_only_2x    equity $   945.12  exposure $     +317  
+2026-12-26 16:14:55,305    oscillators_2x   equity $   802.69  exposure $     +273  
+2026-12-26 16:14:55,305    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 16:14:55,305    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 16:14:55,310 hour 2026-12-26 10:00 UTC  BTC $49,343
+2026-12-26 16:14:55,310    all_metrics_1x   equity $   936.65  exposure $     +158  
+2026-12-26 16:14:55,310    all_metrics_2x   equity $   855.36  exposure $     +291  
+2026-12-26 16:14:55,310    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 16:14:55,310    trend_only_2x    equity $   948.62  exposure $     +317  
+2026-12-26 16:14:55,310    oscillators_2x   equity $   805.67  exposure $     +273  
+2026-12-26 16:14:55,310    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 16:14:55,310    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 16:14:55,314 hour 2026-12-26 11:00 UTC  BTC $49,240
+2026-12-26 16:14:55,314    all_metrics_1x   equity $   936.33  exposure $     +158  
+2026-12-26 16:14:55,314    all_metrics_2x   equity $   854.77  exposure $     +291  
+2026-12-26 16:14:55,314    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 16:14:55,314    trend_only_2x    equity $   947.96  exposure $     +317  
+2026-12-26 16:14:55,314    oscillators_2x   equity $   805.11  exposure $     +273  
+2026-12-26 16:14:55,314    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 16:14:55,314    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 16:14:55,352 hour 2026-12-26 12:00 UTC  BTC $49,213
+2026-12-26 16:14:55,353    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-26 16:14:55,353    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-26 16:14:55,353    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 16:14:55,353    trend_only_2x    equity $   947.79  exposure $     +317  no trade
+2026-12-26 16:14:55,353    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-26 16:14:55,353    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 16:14:55,353    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-26 16:14:55,361 hour 2026-12-26 13:00 UTC  BTC $49,407
+2026-12-26 16:14:55,361    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-26 16:14:55,361    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-26 16:14:55,361    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 16:14:55,361    trend_only_2x    equity $   949.03  exposure $     +317  
+2026-12-26 16:14:55,361    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-26 16:14:55,361    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 16:14:55,361    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 16:14:55,365 hour 2026-12-26 14:00 UTC  BTC $49,289
+2026-12-26 16:14:55,365    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-26 16:14:55,366    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-26 16:14:55,366    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 16:14:55,366    trend_only_2x    equity $   948.28  exposure $     +317  
+2026-12-26 16:14:55,366    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-26 16:14:55,366    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 16:14:55,366    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 16:14:55,370 hour 2026-12-26 15:00 UTC  BTC $49,336
+2026-12-26 16:14:55,370    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-26 16:14:55,370    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-26 16:14:55,370    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 16:14:55,370    trend_only_2x    equity $   948.58  exposure $     +317  
+2026-12-26 16:14:55,370    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-26 16:14:55,370    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 16:14:55,370    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 20:46:04,186 paper trader started: 7 bots, BTC-USD
+2026-12-26 20:46:05,740 hour 2026-12-26 16:00 UTC  BTC $49,318
+2026-12-26 20:46:05,740    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-26 20:46:05,740    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-26 20:46:05,740    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 20:46:05,740    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-26 20:46:05,740    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-26 20:46:05,740    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 20:46:05,740    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-26 20:46:05,743 hour 2026-12-26 17:00 UTC  BTC $49,349
+2026-12-26 20:46:05,743    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-26 20:46:05,743    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-26 20:46:05,743    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 20:46:05,743    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-26 20:46:05,743    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-26 20:46:05,743    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 20:46:05,743    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 20:46:05,746 hour 2026-12-26 18:00 UTC  BTC $49,591
+2026-12-26 20:46:05,746    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-26 20:46:05,746    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-26 20:46:05,746    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 20:46:05,746    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-26 20:46:05,746    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-26 20:46:05,746    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 20:46:05,746    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-26 20:46:05,749 hour 2026-12-26 19:00 UTC  BTC $49,463
+2026-12-26 20:46:05,749    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-26 20:46:05,749    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-26 20:46:05,749    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-26 20:46:05,749    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-26 20:46:05,749    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-26 20:46:05,749    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-26 20:46:05,749    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 00:34:06,039 paper trader started: 7 bots, BTC-USD
+2026-12-27 00:34:07,648 hour 2026-12-26 20:00 UTC  BTC $49,408
+2026-12-27 00:34:07,648    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-27 00:34:07,648    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-27 00:34:07,648    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 00:34:07,648    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-27 00:34:07,648    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-27 00:34:07,648    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 00:34:07,648    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-27 00:34:07,654 hour 2026-12-26 21:00 UTC  BTC $49,185
+2026-12-27 00:34:07,654    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 00:34:07,654    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 00:34:07,654    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 00:34:07,654    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 00:34:07,654    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 00:34:07,654    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 00:34:07,654    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 00:34:07,658 hour 2026-12-26 22:00 UTC  BTC $49,220
+2026-12-27 00:34:07,658    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 00:34:07,658    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 00:34:07,658    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 00:34:07,658    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 00:34:07,658    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 00:34:07,658    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 00:34:07,658    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 00:34:07,662 hour 2026-12-26 23:00 UTC  BTC $49,304
+2026-12-27 00:34:07,662    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 00:34:07,662    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 00:34:07,662    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 00:34:07,662    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 00:34:07,662    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 00:34:07,662    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 00:34:07,662    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 07:01:26,336 paper trader started: 7 bots, BTC-USD
+2026-12-27 07:01:27,884 hour 2026-12-27 00:00 UTC  BTC $49,194
+2026-12-27 07:01:27,884    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-27 07:01:27,884    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-27 07:01:27,884    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 07:01:27,884    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-27 07:01:27,884    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-27 07:01:27,884    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 07:01:27,884    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-27 07:01:27,887 hour 2026-12-27 01:00 UTC  BTC $49,242
+2026-12-27 07:01:27,887    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 07:01:27,887    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 07:01:27,887    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 07:01:27,887    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 07:01:27,887    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 07:01:27,887    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 07:01:27,887    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 07:01:27,890 hour 2026-12-27 02:00 UTC  BTC $49,177
+2026-12-27 07:01:27,890    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 07:01:27,890    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 07:01:27,890    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 07:01:27,890    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 07:01:27,890    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 07:01:27,890    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 07:01:27,890    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 07:01:27,892 hour 2026-12-27 03:00 UTC  BTC $49,255
+2026-12-27 07:01:27,892    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 07:01:27,892    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 07:01:27,892    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 07:01:27,892    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 07:01:27,892    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 07:01:27,892    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 07:01:27,892    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 07:01:27,908 hour 2026-12-27 04:00 UTC  BTC $49,160
+2026-12-27 07:01:27,908    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-27 07:01:27,908    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-27 07:01:27,908    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 07:01:27,908    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-27 07:01:27,908    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-27 07:01:27,908    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 07:01:27,908    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-27 07:01:27,911 hour 2026-12-27 05:00 UTC  BTC $49,210
+2026-12-27 07:01:27,911    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 07:01:27,911    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 07:01:27,911    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 07:01:27,911    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 07:01:27,911    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 07:01:27,911    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 07:01:27,911    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 07:01:27,913 hour 2026-12-27 06:00 UTC  BTC $49,301
+2026-12-27 07:01:27,913    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 07:01:27,913    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 07:01:27,913    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 07:01:27,913    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 07:01:27,913    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 07:01:27,913    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 07:01:27,913    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 14:26:38,132 paper trader started: 7 bots, BTC-USD
+2026-12-27 14:26:39,954 hour 2026-12-27 07:00 UTC  BTC $49,567
+2026-12-27 14:26:39,954    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 14:26:39,954    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 14:26:39,954    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 14:26:39,954    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 14:26:39,954    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 14:26:39,955    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 14:26:39,955    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 14:26:39,975 hour 2026-12-27 08:00 UTC  BTC $49,732
+2026-12-27 14:26:39,975    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-27 14:26:39,975    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-27 14:26:39,975    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 14:26:39,975    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-27 14:26:39,975    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-27 14:26:39,975    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 14:26:39,975    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-27 14:26:39,978 hour 2026-12-27 09:00 UTC  BTC $49,639
+2026-12-27 14:26:39,978    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 14:26:39,978    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 14:26:39,978    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 14:26:39,978    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 14:26:39,978    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 14:26:39,978    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 14:26:39,978    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 14:26:39,980 hour 2026-12-27 10:00 UTC  BTC $49,759
+2026-12-27 14:26:39,980    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 14:26:39,981    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 14:26:39,981    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 14:26:39,981    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 14:26:39,981    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 14:26:39,981    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 14:26:39,981    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 14:26:39,983 hour 2026-12-27 11:00 UTC  BTC $49,980
+2026-12-27 14:26:39,983    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 14:26:39,983    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 14:26:39,983    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 14:26:39,983    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 14:26:39,983    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 14:26:39,983    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 14:26:39,983    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 14:26:40,002 hour 2026-12-27 12:00 UTC  BTC $49,767
+2026-12-27 14:26:40,002    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-27 14:26:40,002    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-27 14:26:40,002    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 14:26:40,002    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-27 14:26:40,002    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-27 14:26:40,003    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 14:26:40,003    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-27 14:26:40,005 hour 2026-12-27 13:00 UTC  BTC $49,569
+2026-12-27 14:26:40,005    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 14:26:40,005    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 14:26:40,005    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 14:26:40,005    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 14:26:40,005    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 14:26:40,005    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 14:26:40,005    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 19:37:16,972 paper trader started: 7 bots, BTC-USD
+2026-12-27 19:37:18,637 hour 2026-12-27 14:00 UTC  BTC $49,811
+2026-12-27 19:37:18,637    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 19:37:18,637    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 19:37:18,637    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 19:37:18,637    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 19:37:18,637    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 19:37:18,637    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 19:37:18,637    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 19:37:18,641 hour 2026-12-27 15:00 UTC  BTC $49,910
+2026-12-27 19:37:18,641    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 19:37:18,641    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 19:37:18,641    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 19:37:18,641    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 19:37:18,641    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 19:37:18,641    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 19:37:18,641    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 19:37:18,749 hour 2026-12-27 16:00 UTC  BTC $49,861
+2026-12-27 19:37:18,749    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-27 19:37:18,749    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-27 19:37:18,749    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 19:37:18,749    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-27 19:37:18,749    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-27 19:37:18,749    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 19:37:18,749    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-27 19:37:18,786 hour 2026-12-27 17:00 UTC  BTC $50,139
+2026-12-27 19:37:18,786    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 19:37:18,786    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 19:37:18,786    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 19:37:18,786    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 19:37:18,786    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 19:37:18,786    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 19:37:18,786    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 19:37:18,790 hour 2026-12-27 18:00 UTC  BTC $50,166
+2026-12-27 19:37:18,790    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 19:37:18,790    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 19:37:18,790    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 19:37:18,790    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 19:37:18,790    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 19:37:18,790    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 19:37:18,790    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 23:41:59,954 paper trader started: 7 bots, BTC-USD
+2026-12-27 23:42:01,362 hour 2026-12-27 19:00 UTC  BTC $50,166
+2026-12-27 23:42:01,362    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 23:42:01,362    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 23:42:01,362    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 23:42:01,362    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 23:42:01,362    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 23:42:01,362    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 23:42:01,362    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 23:42:01,387 hour 2026-12-27 20:00 UTC  BTC $49,729
+2026-12-27 23:42:01,387    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-27 23:42:01,387    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-27 23:42:01,387    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 23:42:01,387    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-27 23:42:01,387    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-27 23:42:01,387    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 23:42:01,387    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-27 23:42:01,390 hour 2026-12-27 21:00 UTC  BTC $49,628
+2026-12-27 23:42:01,391    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 23:42:01,391    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 23:42:01,391    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 23:42:01,391    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 23:42:01,391    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 23:42:01,391    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 23:42:01,391    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-27 23:42:01,394 hour 2026-12-27 22:00 UTC  BTC $49,546
+2026-12-27 23:42:01,394    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-27 23:42:01,394    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-27 23:42:01,394    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-27 23:42:01,394    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-27 23:42:01,394    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-27 23:42:01,394    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-27 23:42:01,394    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-28 05:59:21,943 paper trader started: 7 bots, BTC-USD
+2026-12-28 05:59:23,626 hour 2026-12-27 23:00 UTC  BTC $49,249
+2026-12-28 05:59:23,626    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 05:59:23,626    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 05:59:23,626    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 05:59:23,626    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-28 05:59:23,626    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-28 05:59:23,626    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 05:59:23,626    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-28 05:59:23,650 hour 2026-12-28 00:00 UTC  BTC $49,180
+2026-12-28 05:59:23,650    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-28 05:59:23,650    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-28 05:59:23,650    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 05:59:23,650    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-28 05:59:23,650    oscillators_2x   equity $   804.64  exposure $       +0  no trade
+2026-12-28 05:59:23,650    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 05:59:23,650    dist_ma20_2x     equity $   783.61  exposure $       +0  no trade
+2026-12-28 05:59:23,654 hour 2026-12-28 01:00 UTC  BTC $48,763
+2026-12-28 05:59:23,654    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 05:59:23,654    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 05:59:23,654    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 05:59:23,654    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-28 05:59:23,654    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-28 05:59:23,654    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 05:59:23,654    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-28 05:59:23,657 hour 2026-12-28 02:00 UTC  BTC $48,474
+2026-12-28 05:59:23,657    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 05:59:23,657    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 05:59:23,658    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 05:59:23,658    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-28 05:59:23,658    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-28 05:59:23,658    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 05:59:23,658    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-28 05:59:23,661 hour 2026-12-28 03:00 UTC  BTC $48,549
+2026-12-28 05:59:23,661    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 05:59:23,661    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 05:59:23,661    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 05:59:23,661    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-28 05:59:23,661    oscillators_2x   equity $   804.64  exposure $       +0  
+2026-12-28 05:59:23,661    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 05:59:23,661    dist_ma20_2x     equity $   783.61  exposure $       +0  
+2026-12-28 05:59:23,693 hour 2026-12-28 04:00 UTC  BTC $48,296
+2026-12-28 05:59:23,694    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-28 05:59:23,694    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-28 05:59:23,694    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 05:59:23,694    trend_only_2x    equity $   948.08  exposure $       +0  no trade
+2026-12-28 05:59:23,694    oscillators_2x   equity $   804.58  exposure $     -268  OPEN SHORT
+2026-12-28 05:59:23,694    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 05:59:23,694    dist_ma20_2x     equity $   783.56  exposure $     +261  OPEN LONG
+2026-12-28 16:18:19,634 paper trader started: 7 bots, BTC-USD
+2026-12-28 16:18:21,402 hour 2026-12-28 05:00 UTC  BTC $48,366
+2026-12-28 16:18:21,403    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,403    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,403    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,403    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-28 16:18:21,403    oscillators_2x   equity $   804.20  exposure $     -268  
+2026-12-28 16:18:21,403    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,403    dist_ma20_2x     equity $   783.93  exposure $     +261  
+2026-12-28 16:18:21,407 hour 2026-12-28 06:00 UTC  BTC $48,349
+2026-12-28 16:18:21,407    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,407    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,407    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,407    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-28 16:18:21,407    oscillators_2x   equity $   804.29  exposure $     -268  
+2026-12-28 16:18:21,407    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,407    dist_ma20_2x     equity $   783.84  exposure $     +261  
+2026-12-28 16:18:21,410 hour 2026-12-28 07:00 UTC  BTC $47,968
+2026-12-28 16:18:21,411    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,411    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,411    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,411    trend_only_2x    equity $   948.08  exposure $       +0  
+2026-12-28 16:18:21,411    oscillators_2x   equity $   806.40  exposure $     -268  
+2026-12-28 16:18:21,411    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,411    dist_ma20_2x     equity $   781.78  exposure $     +261  
+2026-12-28 16:18:21,450 hour 2026-12-28 08:00 UTC  BTC $48,174
+2026-12-28 16:18:21,450    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-28 16:18:21,450    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-28 16:18:21,450    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,450    trend_only_2x    equity $   948.02  exposure $     +316  OPEN LONG
+2026-12-28 16:18:21,450    oscillators_2x   equity $   805.21  exposure $     -537  OPEN SHORT
+2026-12-28 16:18:21,450    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,450    dist_ma20_2x     equity $   782.84  exposure $     +522  OPEN LONG
+2026-12-28 16:18:21,454 hour 2026-12-28 09:00 UTC  BTC $48,286
+2026-12-28 16:18:21,454    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,454    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,454    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,454    trend_only_2x    equity $   948.75  exposure $     +316  
+2026-12-28 16:18:21,454    oscillators_2x   equity $   803.96  exposure $     -537  
+2026-12-28 16:18:21,454    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,454    dist_ma20_2x     equity $   784.05  exposure $     +522  
+2026-12-28 16:18:21,458 hour 2026-12-28 10:00 UTC  BTC $48,151
+2026-12-28 16:18:21,458    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,458    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,458    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,458    trend_only_2x    equity $   947.87  exposure $     +316  
+2026-12-28 16:18:21,458    oscillators_2x   equity $   805.46  exposure $     -537  
+2026-12-28 16:18:21,458    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,458    dist_ma20_2x     equity $   782.60  exposure $     +522  
+2026-12-28 16:18:21,461 hour 2026-12-28 11:00 UTC  BTC $48,105
+2026-12-28 16:18:21,461    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,461    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,462    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,462    trend_only_2x    equity $   947.56  exposure $     +316  
+2026-12-28 16:18:21,462    oscillators_2x   equity $   805.98  exposure $     -537  
+2026-12-28 16:18:21,462    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,462    dist_ma20_2x     equity $   782.09  exposure $     +522  
+2026-12-28 16:18:21,487 hour 2026-12-28 12:00 UTC  BTC $48,278
+2026-12-28 16:18:21,487    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-28 16:18:21,487    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-28 16:18:21,487    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,487    trend_only_2x    equity $   948.64  exposure $     +632  OPEN LONG
+2026-12-28 16:18:21,487    oscillators_2x   equity $   804.00  exposure $     -805  OPEN SHORT
+2026-12-28 16:18:21,487    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,487    dist_ma20_2x     equity $   783.97  exposure $     +522  no trade
+2026-12-28 16:18:21,491 hour 2026-12-28 13:00 UTC  BTC $48,575
+2026-12-28 16:18:21,491    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,491    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,491    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,491    trend_only_2x    equity $   952.53  exposure $     +632  
+2026-12-28 16:18:21,491    oscillators_2x   equity $   799.04  exposure $     -805  
+2026-12-28 16:18:21,491    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,491    dist_ma20_2x     equity $   787.18  exposure $     +522  
+2026-12-28 16:18:21,494 hour 2026-12-28 14:00 UTC  BTC $48,478
+2026-12-28 16:18:21,494    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,494    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,495    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,495    trend_only_2x    equity $   951.26  exposure $     +632  
+2026-12-28 16:18:21,495    oscillators_2x   equity $   800.66  exposure $     -805  
+2026-12-28 16:18:21,495    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,495    dist_ma20_2x     equity $   786.13  exposure $     +522  
+2026-12-28 16:18:21,498 hour 2026-12-28 15:00 UTC  BTC $48,502
+2026-12-28 16:18:21,498    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-28 16:18:21,498    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-28 16:18:21,498    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-28 16:18:21,498    trend_only_2x    equity $   951.58  exposure $     +632  
+2026-12-28 16:18:21,498    oscillators_2x   equity $   800.26  exposure $     -805  
+2026-12-28 16:18:21,498    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-28 16:18:21,498    dist_ma20_2x     equity $   786.39  exposure $     +522  
+2026-12-29 00:58:05,723 paper trader started: 7 bots, BTC-USD
+2026-12-29 00:58:07,099 hour 2026-12-28 16:00 UTC  BTC $48,593
+2026-12-29 00:58:07,100    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 00:58:07,100    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 00:58:07,100    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,100    trend_only_2x    equity $   952.70  exposure $     +950  OPEN LONG
+2026-12-29 00:58:07,100    oscillators_2x   equity $   798.75  exposure $     -805  no trade
+2026-12-29 00:58:07,100    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,100    dist_ma20_2x     equity $   787.37  exposure $     +522  no trade
+2026-12-29 00:58:07,102 hour 2026-12-28 17:00 UTC  BTC $48,552
+2026-12-29 00:58:07,102    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 00:58:07,102    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 00:58:07,103    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,103    trend_only_2x    equity $   951.91  exposure $     +950  
+2026-12-29 00:58:07,103    oscillators_2x   equity $   799.42  exposure $     -805  
+2026-12-29 00:58:07,103    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,103    dist_ma20_2x     equity $   786.94  exposure $     +522  
+2026-12-29 00:58:07,105 hour 2026-12-28 18:00 UTC  BTC $48,415
+2026-12-29 00:58:07,105    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 00:58:07,105    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 00:58:07,105    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,105    trend_only_2x    equity $   949.21  exposure $     +950  
+2026-12-29 00:58:07,105    oscillators_2x   equity $   801.72  exposure $     -805  
+2026-12-29 00:58:07,105    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,105    dist_ma20_2x     equity $   785.45  exposure $     +522  
+2026-12-29 00:58:07,109 hour 2026-12-28 19:00 UTC  BTC $48,545
+2026-12-29 00:58:07,109    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 00:58:07,109    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 00:58:07,109    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,109    trend_only_2x    equity $   951.77  exposure $     +950  
+2026-12-29 00:58:07,109    oscillators_2x   equity $   799.54  exposure $     -805  
+2026-12-29 00:58:07,109    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,109    dist_ma20_2x     equity $   786.86  exposure $     +522  
+2026-12-29 00:58:07,126 hour 2026-12-28 20:00 UTC  BTC $48,620
+2026-12-29 00:58:07,126    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 00:58:07,126    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 00:58:07,126    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,126    trend_only_2x    equity $   953.18  exposure $   +1,268  OPEN LONG
+2026-12-29 00:58:07,126    oscillators_2x   equity $   798.28  exposure $     -805  no trade
+2026-12-29 00:58:07,126    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,126    dist_ma20_2x     equity $   787.68  exposure $     +522  no trade
+2026-12-29 00:58:07,129 hour 2026-12-28 21:00 UTC  BTC $48,584
+2026-12-29 00:58:07,129    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 00:58:07,129    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 00:58:07,129    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,129    trend_only_2x    equity $   952.23  exposure $   +1,268  
+2026-12-29 00:58:07,129    oscillators_2x   equity $   798.89  exposure $     -805  
+2026-12-29 00:58:07,129    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,129    dist_ma20_2x     equity $   787.28  exposure $     +522  
+2026-12-29 00:58:07,132 hour 2026-12-28 22:00 UTC  BTC $48,651
+2026-12-29 00:58:07,132    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 00:58:07,132    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 00:58:07,132    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,132    trend_only_2x    equity $   953.99  exposure $   +1,268  
+2026-12-29 00:58:07,132    oscillators_2x   equity $   797.77  exposure $     -805  
+2026-12-29 00:58:07,132    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,132    dist_ma20_2x     equity $   788.01  exposure $     +522  
+2026-12-29 00:58:07,135 hour 2026-12-28 23:00 UTC  BTC $48,965
+2026-12-29 00:58:07,135    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 00:58:07,135    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 00:58:07,135    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 00:58:07,135    trend_only_2x    equity $   962.19  exposure $   +1,268  
+2026-12-29 00:58:07,135    oscillators_2x   equity $   792.54  exposure $     -805  
+2026-12-29 00:58:07,135    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 00:58:07,135    dist_ma20_2x     equity $   791.40  exposure $     +522  
+2026-12-29 08:07:53,225 paper trader started: 7 bots, BTC-USD
+2026-12-29 08:07:54,671 hour 2026-12-29 00:00 UTC  BTC $48,886
+2026-12-29 08:07:54,671    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 08:07:54,671    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 08:07:54,671    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,671    trend_only_2x    equity $   960.14  exposure $   +1,268  no trade
+2026-12-29 08:07:54,671    oscillators_2x   equity $   793.85  exposure $     -805  no trade
+2026-12-29 08:07:54,671    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,672    dist_ma20_2x     equity $   790.55  exposure $     +522  no trade
+2026-12-29 08:07:54,676 hour 2026-12-29 01:00 UTC  BTC $48,907
+2026-12-29 08:07:54,676    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 08:07:54,676    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 08:07:54,676    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,676    trend_only_2x    equity $   960.68  exposure $   +1,268  
+2026-12-29 08:07:54,676    oscillators_2x   equity $   793.50  exposure $     -805  
+2026-12-29 08:07:54,676    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,676    dist_ma20_2x     equity $   790.78  exposure $     +522  
+2026-12-29 08:07:54,680 hour 2026-12-29 02:00 UTC  BTC $48,829
+2026-12-29 08:07:54,680    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 08:07:54,680    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 08:07:54,680    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,680    trend_only_2x    equity $   958.64  exposure $   +1,268  
+2026-12-29 08:07:54,680    oscillators_2x   equity $   794.81  exposure $     -805  
+2026-12-29 08:07:54,680    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,681    dist_ma20_2x     equity $   789.93  exposure $     +522  
+2026-12-29 08:07:54,684 hour 2026-12-29 03:00 UTC  BTC $49,088
+2026-12-29 08:07:54,684    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 08:07:54,684    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 08:07:54,685    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,685    trend_only_2x    equity $   965.43  exposure $   +1,268  
+2026-12-29 08:07:54,685    oscillators_2x   equity $   790.48  exposure $     -805  
+2026-12-29 08:07:54,685    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,685    dist_ma20_2x     equity $   792.74  exposure $     +522  
+2026-12-29 08:07:54,720 hour 2026-12-29 04:00 UTC  BTC $49,136
+2026-12-29 08:07:54,720    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 08:07:54,720    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 08:07:54,720    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,720    trend_only_2x    equity $   966.67  exposure $   +1,268  no trade
+2026-12-29 08:07:54,720    oscillators_2x   equity $   789.36  exposure $     -536  no trade
+2026-12-29 08:07:54,720    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,720    dist_ma20_2x     equity $   792.94  exposure $     +261  no trade
+2026-12-29 08:07:54,724 hour 2026-12-29 05:00 UTC  BTC $48,985
+2026-12-29 08:07:54,724    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 08:07:54,724    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 08:07:54,724    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,724    trend_only_2x    equity $   962.73  exposure $   +1,268  
+2026-12-29 08:07:54,724    oscillators_2x   equity $   791.04  exposure $     -536  
+2026-12-29 08:07:54,724    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,724    dist_ma20_2x     equity $   792.12  exposure $     +261  
+2026-12-29 08:07:54,728 hour 2026-12-29 06:00 UTC  BTC $48,883
+2026-12-29 08:07:54,728    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 08:07:54,728    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 08:07:54,728    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,729    trend_only_2x    equity $   960.05  exposure $   +1,268  
+2026-12-29 08:07:54,729    oscillators_2x   equity $   792.18  exposure $     -536  
+2026-12-29 08:07:54,729    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,729    dist_ma20_2x     equity $   791.57  exposure $     +261  
+2026-12-29 08:07:54,733 hour 2026-12-29 07:00 UTC  BTC $48,448
+2026-12-29 08:07:54,733    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 08:07:54,733    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 08:07:54,733    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 08:07:54,733    trend_only_2x    equity $   948.68  exposure $   +1,268  
+2026-12-29 08:07:54,733    oscillators_2x   equity $   797.01  exposure $     -536  
+2026-12-29 08:07:54,733    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 08:07:54,733    dist_ma20_2x     equity $   789.21  exposure $     +261  
+2026-12-29 17:06:39,936 paper trader started: 7 bots, BTC-USD
+2026-12-29 17:06:41,914 hour 2026-12-29 08:00 UTC  BTC $48,632
+2026-12-29 17:06:41,914    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 17:06:41,914    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 17:06:41,914    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:41,914    trend_only_2x    equity $   953.11  exposure $     +952  no trade
+2026-12-29 17:06:41,914    oscillators_2x   equity $   794.64  exposure $     -268  no trade
+2026-12-29 17:06:41,914    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:41,914    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-29 17:06:41,920 hour 2026-12-29 09:00 UTC  BTC $48,607
+2026-12-29 17:06:41,920    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 17:06:41,921    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 17:06:41,921    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:41,921    trend_only_2x    equity $   952.61  exposure $     +952  
+2026-12-29 17:06:41,921    oscillators_2x   equity $   794.78  exposure $     -268  
+2026-12-29 17:06:41,921    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:41,921    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 17:06:41,928 hour 2026-12-29 10:00 UTC  BTC $48,267
+2026-12-29 17:06:41,928    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 17:06:41,928    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 17:06:41,928    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:41,928    trend_only_2x    equity $   945.94  exposure $     +952  
+2026-12-29 17:06:41,928    oscillators_2x   equity $   796.67  exposure $     -268  
+2026-12-29 17:06:41,928    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:41,928    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 17:06:42,059 hour 2026-12-29 11:00 UTC  BTC $48,232
+2026-12-29 17:06:42,059    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 17:06:42,059    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 17:06:42,059    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:42,059    trend_only_2x    equity $   945.26  exposure $     +952  
+2026-12-29 17:06:42,060    oscillators_2x   equity $   796.86  exposure $     -268  
+2026-12-29 17:06:42,060    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:42,060    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 17:06:42,354 hour 2026-12-29 12:00 UTC  BTC $48,319
+2026-12-29 17:06:42,354    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 17:06:42,354    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 17:06:42,354    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:42,354    trend_only_2x    equity $   946.59  exposure $     +635  no trade
+2026-12-29 17:06:42,355    oscillators_2x   equity $   796.06  exposure $       +0  no trade
+2026-12-29 17:06:42,355    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:42,355    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-29 17:06:42,361 hour 2026-12-29 13:00 UTC  BTC $48,217
+2026-12-29 17:06:42,362    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 17:06:42,362    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 17:06:42,362    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:42,362    trend_only_2x    equity $   945.26  exposure $     +635  
+2026-12-29 17:06:42,362    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 17:06:42,362    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:42,362    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 17:06:42,369 hour 2026-12-29 14:00 UTC  BTC $48,322
+2026-12-29 17:06:42,369    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 17:06:42,369    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 17:06:42,369    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:42,369    trend_only_2x    equity $   946.63  exposure $     +635  
+2026-12-29 17:06:42,369    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 17:06:42,369    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:42,369    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 17:06:42,417 hour 2026-12-29 15:00 UTC  BTC $48,228
+2026-12-29 17:06:42,418    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 17:06:42,418    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 17:06:42,418    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:42,418    trend_only_2x    equity $   945.40  exposure $     +635  
+2026-12-29 17:06:42,418    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 17:06:42,418    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:42,418    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 17:06:42,463 hour 2026-12-29 16:00 UTC  BTC $48,145
+2026-12-29 17:06:42,463    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 17:06:42,463    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 17:06:42,463    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 17:06:42,463    trend_only_2x    equity $   943.94  exposure $     +318  no trade
+2026-12-29 17:06:42,463    oscillators_2x   equity $   796.06  exposure $       +0  no trade
+2026-12-29 17:06:42,463    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 17:06:42,463    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-29 23:26:16,944 paper trader started: 7 bots, BTC-USD
+2026-12-29 23:26:18,404 hour 2026-12-29 17:00 UTC  BTC $48,000
+2026-12-29 23:26:18,404    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 23:26:18,404    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 23:26:18,404    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 23:26:18,404    trend_only_2x    equity $   942.99  exposure $     +318  
+2026-12-29 23:26:18,404    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 23:26:18,404    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 23:26:18,404    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 23:26:18,408 hour 2026-12-29 18:00 UTC  BTC $47,907
+2026-12-29 23:26:18,408    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 23:26:18,409    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 23:26:18,409    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 23:26:18,409    trend_only_2x    equity $   942.38  exposure $     +318  
+2026-12-29 23:26:18,409    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 23:26:18,409    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 23:26:18,409    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 23:26:18,413 hour 2026-12-29 19:00 UTC  BTC $47,793
+2026-12-29 23:26:18,413    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 23:26:18,413    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 23:26:18,413    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 23:26:18,413    trend_only_2x    equity $   941.64  exposure $     +318  
+2026-12-29 23:26:18,413    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 23:26:18,413    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 23:26:18,413    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 23:26:18,442 hour 2026-12-29 20:00 UTC  BTC $47,902
+2026-12-29 23:26:18,443    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-29 23:26:18,443    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-29 23:26:18,443    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 23:26:18,443    trend_only_2x    equity $   941.97  exposure $       +0  no trade
+2026-12-29 23:26:18,443    oscillators_2x   equity $   796.06  exposure $       +0  no trade
+2026-12-29 23:26:18,443    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 23:26:18,443    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-29 23:26:18,447 hour 2026-12-29 21:00 UTC  BTC $48,087
+2026-12-29 23:26:18,447    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 23:26:18,447    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 23:26:18,447    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 23:26:18,447    trend_only_2x    equity $   941.97  exposure $       +0  
+2026-12-29 23:26:18,447    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 23:26:18,447    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 23:26:18,447    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-29 23:26:18,451 hour 2026-12-29 22:00 UTC  BTC $48,110
+2026-12-29 23:26:18,451    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-29 23:26:18,451    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-29 23:26:18,451    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-29 23:26:18,451    trend_only_2x    equity $   941.97  exposure $       +0  
+2026-12-29 23:26:18,451    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-29 23:26:18,451    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-29 23:26:18,451    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 05:59:41,376 paper trader started: 7 bots, BTC-USD
+2026-12-30 05:59:42,879 hour 2026-12-29 23:00 UTC  BTC $48,029
+2026-12-30 05:59:42,879    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 05:59:42,879    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 05:59:42,879    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 05:59:42,879    trend_only_2x    equity $   941.97  exposure $       +0  
+2026-12-30 05:59:42,879    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-30 05:59:42,879    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 05:59:42,879    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 05:59:42,903 hour 2026-12-30 00:00 UTC  BTC $48,140
+2026-12-30 05:59:42,903    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-30 05:59:42,903    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-30 05:59:42,903    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 05:59:42,903    trend_only_2x    equity $   941.97  exposure $       +0  no trade
+2026-12-30 05:59:42,903    oscillators_2x   equity $   796.06  exposure $       +0  no trade
+2026-12-30 05:59:42,903    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 05:59:42,903    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-30 05:59:42,907 hour 2026-12-30 01:00 UTC  BTC $48,132
+2026-12-30 05:59:42,907    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 05:59:42,907    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 05:59:42,907    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 05:59:42,907    trend_only_2x    equity $   941.97  exposure $       +0  
+2026-12-30 05:59:42,907    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-30 05:59:42,907    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 05:59:42,907    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 05:59:42,910 hour 2026-12-30 02:00 UTC  BTC $48,175
+2026-12-30 05:59:42,910    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 05:59:42,910    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 05:59:42,910    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 05:59:42,911    trend_only_2x    equity $   941.97  exposure $       +0  
+2026-12-30 05:59:42,911    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-30 05:59:42,911    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 05:59:42,911    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 05:59:42,914 hour 2026-12-30 03:00 UTC  BTC $47,848
+2026-12-30 05:59:42,914    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 05:59:42,914    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 05:59:42,914    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 05:59:42,914    trend_only_2x    equity $   941.97  exposure $       +0  
+2026-12-30 05:59:42,914    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-30 05:59:42,914    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 05:59:42,914    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 05:59:42,937 hour 2026-12-30 04:00 UTC  BTC $47,877
+2026-12-30 05:59:42,937    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-30 05:59:42,937    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-30 05:59:42,937    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 05:59:42,937    trend_only_2x    equity $   941.91  exposure $     +314  OPEN LONG
+2026-12-30 05:59:42,937    oscillators_2x   equity $   796.06  exposure $       +0  no trade
+2026-12-30 05:59:42,937    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 05:59:42,937    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-30 14:02:57,060 paper trader started: 7 bots, BTC-USD
+2026-12-30 14:02:58,618 hour 2026-12-30 05:00 UTC  BTC $48,627
+2026-12-30 14:02:58,618    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 14:02:58,618    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 14:02:58,618    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,618    trend_only_2x    equity $   946.83  exposure $     +314  
+2026-12-30 14:02:58,618    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-30 14:02:58,618    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,618    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 14:02:58,623 hour 2026-12-30 06:00 UTC  BTC $48,609
+2026-12-30 14:02:58,623    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 14:02:58,623    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 14:02:58,623    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,623    trend_only_2x    equity $   946.71  exposure $     +314  
+2026-12-30 14:02:58,623    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-30 14:02:58,623    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,623    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 14:02:58,627 hour 2026-12-30 07:00 UTC  BTC $48,568
+2026-12-30 14:02:58,627    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 14:02:58,627    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 14:02:58,628    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,628    trend_only_2x    equity $   946.44  exposure $     +314  
+2026-12-30 14:02:58,628    oscillators_2x   equity $   796.06  exposure $       +0  
+2026-12-30 14:02:58,628    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,628    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 14:02:58,651 hour 2026-12-30 08:00 UTC  BTC $48,784
+2026-12-30 14:02:58,651    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-30 14:02:58,651    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-30 14:02:58,651    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,651    trend_only_2x    equity $   947.86  exposure $     +314  no trade
+2026-12-30 14:02:58,652    oscillators_2x   equity $   796.00  exposure $     -265  OPEN SHORT
+2026-12-30 14:02:58,652    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,652    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-30 14:02:58,655 hour 2026-12-30 09:00 UTC  BTC $48,612
+2026-12-30 14:02:58,655    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 14:02:58,655    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 14:02:58,655    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,655    trend_only_2x    equity $   946.72  exposure $     +314  
+2026-12-30 14:02:58,655    oscillators_2x   equity $   796.94  exposure $     -265  
+2026-12-30 14:02:58,655    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,655    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 14:02:58,659 hour 2026-12-30 10:00 UTC  BTC $48,792
+2026-12-30 14:02:58,659    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 14:02:58,659    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 14:02:58,659    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,659    trend_only_2x    equity $   947.91  exposure $     +314  
+2026-12-30 14:02:58,659    oscillators_2x   equity $   795.96  exposure $     -265  
+2026-12-30 14:02:58,659    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,659    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 14:02:58,662 hour 2026-12-30 11:00 UTC  BTC $48,626
+2026-12-30 14:02:58,662    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 14:02:58,662    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 14:02:58,662    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,662    trend_only_2x    equity $   946.82  exposure $     +314  
+2026-12-30 14:02:58,662    oscillators_2x   equity $   796.86  exposure $     -265  
+2026-12-30 14:02:58,662    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,663    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 14:02:58,685 hour 2026-12-30 12:00 UTC  BTC $48,631
+2026-12-30 14:02:58,685    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-30 14:02:58,685    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-30 14:02:58,685    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,685    trend_only_2x    equity $   946.85  exposure $     +314  no trade
+2026-12-30 14:02:58,685    oscillators_2x   equity $   796.84  exposure $     -265  no trade
+2026-12-30 14:02:58,685    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,685    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-30 14:02:58,688 hour 2026-12-30 13:00 UTC  BTC $48,756
+2026-12-30 14:02:58,688    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 14:02:58,689    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 14:02:58,689    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 14:02:58,689    trend_only_2x    equity $   947.67  exposure $     +314  
+2026-12-30 14:02:58,689    oscillators_2x   equity $   796.16  exposure $     -265  
+2026-12-30 14:02:58,689    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 14:02:58,689    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 20:42:39,421 paper trader started: 7 bots, BTC-USD
+2026-12-30 20:42:40,868 hour 2026-12-30 14:00 UTC  BTC $49,073
+2026-12-30 20:42:40,868    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 20:42:40,868    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 20:42:40,868    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 20:42:40,868    trend_only_2x    equity $   949.75  exposure $     +314  
+2026-12-30 20:42:40,868    oscillators_2x   equity $   794.43  exposure $     -265  
+2026-12-30 20:42:40,868    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 20:42:40,868    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 20:42:40,872 hour 2026-12-30 15:00 UTC  BTC $48,834
+2026-12-30 20:42:40,873    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 20:42:40,873    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 20:42:40,873    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 20:42:40,873    trend_only_2x    equity $   948.18  exposure $     +314  
+2026-12-30 20:42:40,873    oscillators_2x   equity $   795.74  exposure $     -265  
+2026-12-30 20:42:40,873    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 20:42:40,873    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 20:42:40,902 hour 2026-12-30 16:00 UTC  BTC $48,634
+2026-12-30 20:42:40,902    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-30 20:42:40,902    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-30 20:42:40,902    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 20:42:40,902    trend_only_2x    equity $   946.87  exposure $     +314  no trade
+2026-12-30 20:42:40,902    oscillators_2x   equity $   796.82  exposure $     -265  no trade
+2026-12-30 20:42:40,902    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 20:42:40,903    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-30 20:42:40,907 hour 2026-12-30 17:00 UTC  BTC $48,358
+2026-12-30 20:42:40,907    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 20:42:40,907    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 20:42:40,907    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 20:42:40,907    trend_only_2x    equity $   945.06  exposure $     +314  
+2026-12-30 20:42:40,907    oscillators_2x   equity $   798.32  exposure $     -265  
+2026-12-30 20:42:40,907    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 20:42:40,907    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 20:42:40,911 hour 2026-12-30 18:00 UTC  BTC $48,273
+2026-12-30 20:42:40,911    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 20:42:40,911    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 20:42:40,911    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 20:42:40,911    trend_only_2x    equity $   944.50  exposure $     +314  
+2026-12-30 20:42:40,911    oscillators_2x   equity $   798.79  exposure $     -265  
+2026-12-30 20:42:40,912    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 20:42:40,912    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-30 20:42:40,915 hour 2026-12-30 19:00 UTC  BTC $48,353
+2026-12-30 20:42:40,915    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-30 20:42:40,916    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-30 20:42:40,916    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-30 20:42:40,916    trend_only_2x    equity $   945.03  exposure $     +314  
+2026-12-30 20:42:40,916    oscillators_2x   equity $   798.35  exposure $     -265  
+2026-12-30 20:42:40,916    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-30 20:42:40,916    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-31 01:38:02,717 paper trader started: 7 bots, BTC-USD
+2026-12-31 01:38:04,203 hour 2026-12-30 20:00 UTC  BTC $48,217
+2026-12-31 01:38:04,203    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-31 01:38:04,203    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-31 01:38:04,203    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 01:38:04,204    trend_only_2x    equity $   944.14  exposure $     +314  no trade
+2026-12-31 01:38:04,204    oscillators_2x   equity $   799.09  exposure $     -265  no trade
+2026-12-31 01:38:04,204    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 01:38:04,204    dist_ma20_2x     equity $   789.89  exposure $       +0  no trade
+2026-12-31 01:38:04,206 hour 2026-12-30 21:00 UTC  BTC $48,816
+2026-12-31 01:38:04,206    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 01:38:04,206    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 01:38:04,206    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 01:38:04,207    trend_only_2x    equity $   948.06  exposure $     +314  
+2026-12-31 01:38:04,207    oscillators_2x   equity $   795.83  exposure $     -265  
+2026-12-31 01:38:04,207    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 01:38:04,207    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-31 01:38:04,209 hour 2026-12-30 22:00 UTC  BTC $49,596
+2026-12-31 01:38:04,209    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 01:38:04,209    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 01:38:04,209    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 01:38:04,209    trend_only_2x    equity $   953.18  exposure $     +314  
+2026-12-31 01:38:04,209    oscillators_2x   equity $   791.59  exposure $     -265  
+2026-12-31 01:38:04,209    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 01:38:04,209    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-31 01:38:04,212 hour 2026-12-30 23:00 UTC  BTC $49,949
+2026-12-31 01:38:04,212    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 01:38:04,212    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 01:38:04,212    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 01:38:04,212    trend_only_2x    equity $   955.49  exposure $     +314  
+2026-12-31 01:38:04,212    oscillators_2x   equity $   789.67  exposure $     -265  
+2026-12-31 01:38:04,212    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 01:38:04,212    dist_ma20_2x     equity $   789.89  exposure $       +0  
+2026-12-31 01:38:04,232 hour 2026-12-31 00:00 UTC  BTC $50,983
+2026-12-31 01:38:04,232    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-31 01:38:04,232    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-31 01:38:04,232    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 01:38:04,232    trend_only_2x    equity $   962.27  exposure $     +314  no trade
+2026-12-31 01:38:04,232    oscillators_2x   equity $   784.04  exposure $     -265  no trade
+2026-12-31 01:38:04,232    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 01:38:04,232    dist_ma20_2x     equity $   789.84  exposure $     -263  OPEN SHORT
+2026-12-31 09:15:53,832 paper trader started: 7 bots, BTC-USD
+2026-12-31 09:15:55,116 hour 2026-12-31 01:00 UTC  BTC $50,801
+2026-12-31 09:15:55,116    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 09:15:55,116    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 09:15:55,116    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,116    trend_only_2x    equity $   961.08  exposure $     +314  
+2026-12-31 09:15:55,116    oscillators_2x   equity $   785.03  exposure $     -265  
+2026-12-31 09:15:55,116    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,116    dist_ma20_2x     equity $   790.78  exposure $     -263  
+2026-12-31 09:15:55,119 hour 2026-12-31 02:00 UTC  BTC $50,960
+2026-12-31 09:15:55,119    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 09:15:55,119    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 09:15:55,119    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,119    trend_only_2x    equity $   962.12  exposure $     +314  
+2026-12-31 09:15:55,119    oscillators_2x   equity $   784.17  exposure $     -265  
+2026-12-31 09:15:55,119    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,119    dist_ma20_2x     equity $   789.96  exposure $     -263  
+2026-12-31 09:15:55,121 hour 2026-12-31 03:00 UTC  BTC $51,072
+2026-12-31 09:15:55,121    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 09:15:55,121    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 09:15:55,121    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,121    trend_only_2x    equity $   962.86  exposure $     +314  
+2026-12-31 09:15:55,121    oscillators_2x   equity $   783.56  exposure $     -265  
+2026-12-31 09:15:55,121    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,121    dist_ma20_2x     equity $   789.38  exposure $     -263  
+2026-12-31 09:15:55,143 hour 2026-12-31 04:00 UTC  BTC $51,297
+2026-12-31 09:15:55,143    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-31 09:15:55,143    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-31 09:15:55,143    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,143    trend_only_2x    equity $   963.94  exposure $       +0  no trade
+2026-12-31 09:15:55,143    oscillators_2x   equity $   782.28  exposure $       -5  OPEN LONG
+2026-12-31 09:15:55,143    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,143    dist_ma20_2x     equity $   788.17  exposure $     -526  OPEN SHORT
+2026-12-31 09:15:55,145 hour 2026-12-31 05:00 UTC  BTC $51,350
+2026-12-31 09:15:55,145    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 09:15:55,145    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 09:15:55,145    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,145    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 09:15:55,145    oscillators_2x   equity $   782.27  exposure $       -5  
+2026-12-31 09:15:55,145    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,146    dist_ma20_2x     equity $   787.61  exposure $     -526  
+2026-12-31 09:15:55,148 hour 2026-12-31 06:00 UTC  BTC $50,913
+2026-12-31 09:15:55,148    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 09:15:55,148    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 09:15:55,148    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,148    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 09:15:55,148    oscillators_2x   equity $   782.42  exposure $       -5  
+2026-12-31 09:15:55,148    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,148    dist_ma20_2x     equity $   792.11  exposure $     -526  
+2026-12-31 09:15:55,150 hour 2026-12-31 07:00 UTC  BTC $51,203
+2026-12-31 09:15:55,150    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 09:15:55,150    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 09:15:55,150    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,150    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 09:15:55,150    oscillators_2x   equity $   782.32  exposure $       -5  
+2026-12-31 09:15:55,150    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,150    dist_ma20_2x     equity $   789.13  exposure $     -526  
+2026-12-31 09:15:55,170 hour 2026-12-31 08:00 UTC  BTC $50,934
+2026-12-31 09:15:55,171    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-31 09:15:55,171    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-31 09:15:55,171    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 09:15:55,171    trend_only_2x    equity $   963.94  exposure $       +0  no trade
+2026-12-31 09:15:55,171    oscillators_2x   equity $   782.04  exposure $     +521  OPEN LONG
+2026-12-31 09:15:55,171    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 09:15:55,171    dist_ma20_2x     equity $   791.84  exposure $     -790  OPEN SHORT
+2026-12-31 17:49:13,225 paper trader started: 7 bots, BTC-USD
+2026-12-31 17:49:14,914 hour 2026-12-31 09:00 UTC  BTC $50,819
+2026-12-31 17:49:14,914    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 17:49:14,914    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 17:49:14,914    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,914    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 17:49:14,914    oscillators_2x   equity $   780.86  exposure $     +521  
+2026-12-31 17:49:14,914    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,914    dist_ma20_2x     equity $   793.63  exposure $     -790  
+2026-12-31 17:49:14,920 hour 2026-12-31 10:00 UTC  BTC $50,826
+2026-12-31 17:49:14,920    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 17:49:14,920    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 17:49:14,920    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,920    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 17:49:14,920    oscillators_2x   equity $   780.93  exposure $     +521  
+2026-12-31 17:49:14,920    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,920    dist_ma20_2x     equity $   793.51  exposure $     -790  
+2026-12-31 17:49:14,923 hour 2026-12-31 11:00 UTC  BTC $50,998
+2026-12-31 17:49:14,923    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 17:49:14,923    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 17:49:14,923    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,923    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 17:49:14,923    oscillators_2x   equity $   782.69  exposure $     +521  
+2026-12-31 17:49:14,923    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,923    dist_ma20_2x     equity $   790.85  exposure $     -790  
+2026-12-31 17:49:14,951 hour 2026-12-31 12:00 UTC  BTC $50,931
+2026-12-31 17:49:14,951    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-31 17:49:14,951    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-31 17:49:14,951    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,951    trend_only_2x    equity $   963.94  exposure $       +0  no trade
+2026-12-31 17:49:14,951    oscillators_2x   equity $   782.00  exposure $     +521  no trade
+2026-12-31 17:49:14,951    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,951    dist_ma20_2x     equity $   791.89  exposure $     -790  no trade
+2026-12-31 17:49:14,955 hour 2026-12-31 13:00 UTC  BTC $50,887
+2026-12-31 17:49:14,955    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 17:49:14,955    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 17:49:14,955    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,955    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 17:49:14,955    oscillators_2x   equity $   781.55  exposure $     +521  
+2026-12-31 17:49:14,955    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,955    dist_ma20_2x     equity $   792.57  exposure $     -790  
+2026-12-31 17:49:14,958 hour 2026-12-31 14:00 UTC  BTC $50,670
+2026-12-31 17:49:14,959    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 17:49:14,959    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 17:49:14,959    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,959    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 17:49:14,959    oscillators_2x   equity $   779.34  exposure $     +521  
+2026-12-31 17:49:14,959    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,959    dist_ma20_2x     equity $   795.93  exposure $     -790  
+2026-12-31 17:49:14,962 hour 2026-12-31 15:00 UTC  BTC $49,581
+2026-12-31 17:49:14,962    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 17:49:14,962    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 17:49:14,962    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,962    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 17:49:14,962    oscillators_2x   equity $   768.23  exposure $     +521  
+2026-12-31 17:49:14,962    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,962    dist_ma20_2x     equity $   812.78  exposure $     -790  
+2026-12-31 17:49:14,985 hour 2026-12-31 16:00 UTC  BTC $49,102
+2026-12-31 17:49:14,985    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-31 17:49:14,985    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-31 17:49:14,985    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 17:49:14,985    trend_only_2x    equity $   963.94  exposure $       +0  no trade
+2026-12-31 17:49:14,985    oscillators_2x   equity $   763.34  exposure $     +521  no trade
+2026-12-31 17:49:14,985    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 17:49:14,985    dist_ma20_2x     equity $   820.14  exposure $     -517  OPEN LONG
+2026-12-31 23:25:59,178 paper trader started: 7 bots, BTC-USD
+2026-12-31 23:26:00,665 hour 2026-12-31 17:00 UTC  BTC $49,081
+2026-12-31 23:26:00,665    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 23:26:00,666    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 23:26:00,666    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 23:26:00,666    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 23:26:00,666    oscillators_2x   equity $   763.13  exposure $     +521  
+2026-12-31 23:26:00,666    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 23:26:00,666    dist_ma20_2x     equity $   820.35  exposure $     -517  
+2026-12-31 23:26:00,669 hour 2026-12-31 18:00 UTC  BTC $49,057
+2026-12-31 23:26:00,669    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 23:26:00,669    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 23:26:00,669    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 23:26:00,670    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 23:26:00,670    oscillators_2x   equity $   762.89  exposure $     +521  
+2026-12-31 23:26:00,670    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 23:26:00,670    dist_ma20_2x     equity $   820.58  exposure $     -517  
+2026-12-31 23:26:00,673 hour 2026-12-31 19:00 UTC  BTC $49,267
+2026-12-31 23:26:00,673    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 23:26:00,673    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 23:26:00,673    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 23:26:00,673    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 23:26:00,673    oscillators_2x   equity $   765.03  exposure $     +521  
+2026-12-31 23:26:00,673    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 23:26:00,673    dist_ma20_2x     equity $   818.50  exposure $     -517  
+2026-12-31 23:26:00,698 hour 2026-12-31 20:00 UTC  BTC $49,208
+2026-12-31 23:26:00,698    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2026-12-31 23:26:00,698    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2026-12-31 23:26:00,698    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 23:26:00,698    trend_only_2x    equity $   963.94  exposure $       +0  no trade
+2026-12-31 23:26:00,698    oscillators_2x   equity $   764.43  exposure $     +521  no trade
+2026-12-31 23:26:00,699    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 23:26:00,699    dist_ma20_2x     equity $   819.03  exposure $     -244  OPEN LONG
+2026-12-31 23:26:00,702 hour 2026-12-31 21:00 UTC  BTC $49,351
+2026-12-31 23:26:00,702    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 23:26:00,702    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 23:26:00,702    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 23:26:00,702    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 23:26:00,702    oscillators_2x   equity $   765.89  exposure $     +521  
+2026-12-31 23:26:00,702    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 23:26:00,702    dist_ma20_2x     equity $   818.41  exposure $     -244  
+2026-12-31 23:26:00,706 hour 2026-12-31 22:00 UTC  BTC $49,525
+2026-12-31 23:26:00,706    all_metrics_1x   equity $   936.05  exposure $       +0  
+2026-12-31 23:26:00,706    all_metrics_2x   equity $   854.27  exposure $       +0  
+2026-12-31 23:26:00,706    all_metrics_5x   equity $   824.83  exposure $       +0  
+2026-12-31 23:26:00,706    trend_only_2x    equity $   963.94  exposure $       +0  
+2026-12-31 23:26:00,706    oscillators_2x   equity $   767.66  exposure $     +521  
+2026-12-31 23:26:00,706    volume_vol_2x    equity $   558.65  exposure $       +0  
+2026-12-31 23:26:00,706    dist_ma20_2x     equity $   817.65  exposure $     -244  
+2027-01-01 06:33:53,832 paper trader started: 7 bots, BTC-USD
+2027-01-01 06:33:55,456 hour 2026-12-31 23:00 UTC  BTC $49,316
+2027-01-01 06:33:55,457    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 06:33:55,457    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 06:33:55,457    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 06:33:55,457    trend_only_2x    equity $   963.94  exposure $       +0  
+2027-01-01 06:33:55,457    oscillators_2x   equity $   765.52  exposure $     +521  
+2027-01-01 06:33:55,457    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 06:33:55,457    dist_ma20_2x     equity $   818.56  exposure $     -244  
+2027-01-01 06:33:55,482 hour 2027-01-01 00:00 UTC  BTC $49,209
+2027-01-01 06:33:55,482    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-01 06:33:55,482    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-01 06:33:55,482    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 06:33:55,482    trend_only_2x    equity $   963.87  exposure $     +321  OPEN LONG
+2027-01-01 06:33:55,482    oscillators_2x   equity $   764.43  exposure $     +521  no trade
+2027-01-01 06:33:55,482    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 06:33:55,482    dist_ma20_2x     equity $   818.66  exposure $     +293  OPEN LONG
+2027-01-01 06:33:55,486 hour 2027-01-01 01:00 UTC  BTC $49,118
+2027-01-01 06:33:55,486    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 06:33:55,486    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 06:33:55,486    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 06:33:55,486    trend_only_2x    equity $   963.28  exposure $     +321  
+2027-01-01 06:33:55,486    oscillators_2x   equity $   763.51  exposure $     +521  
+2027-01-01 06:33:55,486    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 06:33:55,486    dist_ma20_2x     equity $   818.08  exposure $     +293  
+2027-01-01 06:33:55,490 hour 2027-01-01 02:00 UTC  BTC $49,270
+2027-01-01 06:33:55,490    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 06:33:55,490    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 06:33:55,490    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 06:33:55,490    trend_only_2x    equity $   964.27  exposure $     +321  
+2027-01-01 06:33:55,490    oscillators_2x   equity $   765.06  exposure $     +521  
+2027-01-01 06:33:55,490    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 06:33:55,490    dist_ma20_2x     equity $   819.05  exposure $     +293  
+2027-01-01 06:33:55,494 hour 2027-01-01 03:00 UTC  BTC $49,153
+2027-01-01 06:33:55,494    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 06:33:55,494    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 06:33:55,494    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 06:33:55,494    trend_only_2x    equity $   963.51  exposure $     +321  
+2027-01-01 06:33:55,494    oscillators_2x   equity $   763.87  exposure $     +521  
+2027-01-01 06:33:55,494    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 06:33:55,494    dist_ma20_2x     equity $   818.31  exposure $     +293  
+2027-01-01 06:33:55,517 hour 2027-01-01 04:00 UTC  BTC $49,068
+2027-01-01 06:33:55,517    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-01 06:33:55,517    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-01 06:33:55,517    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 06:33:55,517    trend_only_2x    equity $   962.89  exposure $     +642  OPEN LONG
+2027-01-01 06:33:55,517    oscillators_2x   equity $   762.69  exposure $     +261  no trade
+2027-01-01 06:33:55,517    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 06:33:55,518    dist_ma20_2x     equity $   817.46  exposure $     +555  no trade
+2027-01-01 06:33:55,521 hour 2027-01-01 05:00 UTC  BTC $49,092
+2027-01-01 06:33:55,521    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 06:33:55,521    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 06:33:55,521    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 06:33:55,521    trend_only_2x    equity $   963.20  exposure $     +642  
+2027-01-01 06:33:55,521    oscillators_2x   equity $   762.82  exposure $     +261  
+2027-01-01 06:33:55,521    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 06:33:55,521    dist_ma20_2x     equity $   817.74  exposure $     +555  
+2027-01-01 15:44:17,079 paper trader started: 7 bots, BTC-USD
+2027-01-01 15:44:18,479 hour 2027-01-01 06:00 UTC  BTC $49,329
+2027-01-01 15:44:18,479    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 15:44:18,479    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 15:44:18,479    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,479    trend_only_2x    equity $   966.30  exposure $     +642  
+2027-01-01 15:44:18,479    oscillators_2x   equity $   764.03  exposure $     +261  
+2027-01-01 15:44:18,479    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,479    dist_ma20_2x     equity $   820.45  exposure $     +555  
+2027-01-01 15:44:18,482 hour 2027-01-01 07:00 UTC  BTC $49,345
+2027-01-01 15:44:18,482    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 15:44:18,482    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 15:44:18,482    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,482    trend_only_2x    equity $   966.50  exposure $     +642  
+2027-01-01 15:44:18,482    oscillators_2x   equity $   764.11  exposure $     +261  
+2027-01-01 15:44:18,482    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,482    dist_ma20_2x     equity $   820.63  exposure $     +555  
+2027-01-01 15:44:18,499 hour 2027-01-01 08:00 UTC  BTC $49,331
+2027-01-01 15:44:18,499    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-01 15:44:18,499    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-01 15:44:18,499    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,499    trend_only_2x    equity $   966.26  exposure $     +964  OPEN LONG
+2027-01-01 15:44:18,499    oscillators_2x   equity $   763.73  exposure $       +0  no trade
+2027-01-01 15:44:18,499    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,499    dist_ma20_2x     equity $   820.17  exposure $     +819  no trade
+2027-01-01 15:44:18,501 hour 2027-01-01 09:00 UTC  BTC $49,440
+2027-01-01 15:44:18,501    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 15:44:18,501    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 15:44:18,501    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,501    trend_only_2x    equity $   968.40  exposure $     +964  
+2027-01-01 15:44:18,501    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 15:44:18,502    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,502    dist_ma20_2x     equity $   821.99  exposure $     +819  
+2027-01-01 15:44:18,504 hour 2027-01-01 10:00 UTC  BTC $49,515
+2027-01-01 15:44:18,504    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 15:44:18,504    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 15:44:18,504    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,504    trend_only_2x    equity $   969.87  exposure $     +964  
+2027-01-01 15:44:18,504    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 15:44:18,504    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,504    dist_ma20_2x     equity $   823.24  exposure $     +819  
+2027-01-01 15:44:18,506 hour 2027-01-01 11:00 UTC  BTC $49,403
+2027-01-01 15:44:18,507    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 15:44:18,507    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 15:44:18,507    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,507    trend_only_2x    equity $   967.67  exposure $     +964  
+2027-01-01 15:44:18,507    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 15:44:18,507    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,507    dist_ma20_2x     equity $   821.37  exposure $     +819  
+2027-01-01 15:44:18,523 hour 2027-01-01 12:00 UTC  BTC $49,323
+2027-01-01 15:44:18,523    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-01 15:44:18,523    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-01 15:44:18,523    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,523    trend_only_2x    equity $   966.10  exposure $     +964  no trade
+2027-01-01 15:44:18,523    oscillators_2x   equity $   763.73  exposure $       +0  no trade
+2027-01-01 15:44:18,523    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,523    dist_ma20_2x     equity $   820.03  exposure $     +819  no trade
+2027-01-01 15:44:18,525 hour 2027-01-01 13:00 UTC  BTC $49,472
+2027-01-01 15:44:18,525    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 15:44:18,525    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 15:44:18,525    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,525    trend_only_2x    equity $   969.01  exposure $     +964  
+2027-01-01 15:44:18,525    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 15:44:18,525    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,525    dist_ma20_2x     equity $   822.51  exposure $     +819  
+2027-01-01 15:44:18,528 hour 2027-01-01 14:00 UTC  BTC $48,895
+2027-01-01 15:44:18,528    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 15:44:18,528    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 15:44:18,528    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 15:44:18,528    trend_only_2x    equity $   957.71  exposure $     +964  
+2027-01-01 15:44:18,528    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 15:44:18,528    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 15:44:18,528    dist_ma20_2x     equity $   812.90  exposure $     +819  
+2027-01-01 22:07:11,370 paper trader started: 7 bots, BTC-USD
+2027-01-01 22:07:12,866 hour 2027-01-01 15:00 UTC  BTC $49,039
+2027-01-01 22:07:12,866    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 22:07:12,866    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 22:07:12,866    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 22:07:12,866    trend_only_2x    equity $   960.54  exposure $     +964  
+2027-01-01 22:07:12,866    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 22:07:12,866    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 22:07:12,866    dist_ma20_2x     equity $   815.31  exposure $     +819  
+2027-01-01 22:07:12,891 hour 2027-01-01 16:00 UTC  BTC $49,097
+2027-01-01 22:07:12,891    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-01 22:07:12,891    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-01 22:07:12,891    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 22:07:12,891    trend_only_2x    equity $   961.68  exposure $     +964  no trade
+2027-01-01 22:07:12,891    oscillators_2x   equity $   763.73  exposure $       +0  no trade
+2027-01-01 22:07:12,891    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 22:07:12,891    dist_ma20_2x     equity $   815.94  exposure $     +546  no trade
+2027-01-01 22:07:12,895 hour 2027-01-01 17:00 UTC  BTC $49,146
+2027-01-01 22:07:12,895    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 22:07:12,895    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 22:07:12,895    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 22:07:12,895    trend_only_2x    equity $   962.63  exposure $     +964  
+2027-01-01 22:07:12,895    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 22:07:12,895    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 22:07:12,895    dist_ma20_2x     equity $   816.48  exposure $     +546  
+2027-01-01 22:07:12,898 hour 2027-01-01 18:00 UTC  BTC $48,952
+2027-01-01 22:07:12,898    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 22:07:12,898    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 22:07:12,898    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 22:07:12,898    trend_only_2x    equity $   958.82  exposure $     +964  
+2027-01-01 22:07:12,898    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 22:07:12,898    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 22:07:12,898    dist_ma20_2x     equity $   814.33  exposure $     +546  
+2027-01-01 22:07:12,902 hour 2027-01-01 19:00 UTC  BTC $49,026
+2027-01-01 22:07:12,902    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 22:07:12,902    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 22:07:12,902    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 22:07:12,902    trend_only_2x    equity $   960.28  exposure $     +964  
+2027-01-01 22:07:12,902    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 22:07:12,902    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 22:07:12,902    dist_ma20_2x     equity $   815.15  exposure $     +546  
+2027-01-01 22:07:12,925 hour 2027-01-01 20:00 UTC  BTC $48,801
+2027-01-01 22:07:12,926    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-01 22:07:12,926    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-01 22:07:12,926    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 22:07:12,926    trend_only_2x    equity $   955.88  exposure $     +964  no trade
+2027-01-01 22:07:12,926    oscillators_2x   equity $   763.73  exposure $       +0  no trade
+2027-01-01 22:07:12,926    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 22:07:12,926    dist_ma20_2x     equity $   812.34  exposure $     +273  no trade
+2027-01-01 22:07:12,930 hour 2027-01-01 21:00 UTC  BTC $47,785
+2027-01-01 22:07:12,930    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-01 22:07:12,930    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-01 22:07:12,930    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-01 22:07:12,930    trend_only_2x    equity $   935.97  exposure $     +964  
+2027-01-01 22:07:12,930    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-01 22:07:12,930    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-01 22:07:12,930    dist_ma20_2x     equity $   806.70  exposure $     +273  
+2027-01-02 03:18:38,217 paper trader started: 7 bots, BTC-USD
+2027-01-02 03:18:39,606 hour 2027-01-01 22:00 UTC  BTC $47,519
+2027-01-02 03:18:39,606    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 03:18:39,606    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 03:18:39,606    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 03:18:39,606    trend_only_2x    equity $   930.76  exposure $     +964  
+2027-01-02 03:18:39,606    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-02 03:18:39,606    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 03:18:39,606    dist_ma20_2x     equity $   805.23  exposure $     +273  
+2027-01-02 03:18:39,609 hour 2027-01-01 23:00 UTC  BTC $47,320
+2027-01-02 03:18:39,609    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 03:18:39,609    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 03:18:39,609    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 03:18:39,609    trend_only_2x    equity $   926.85  exposure $     +964  
+2027-01-02 03:18:39,609    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-02 03:18:39,609    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 03:18:39,609    dist_ma20_2x     equity $   804.12  exposure $     +273  
+2027-01-02 03:18:39,628 hour 2027-01-02 00:00 UTC  BTC $46,769
+2027-01-02 03:18:39,628    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-02 03:18:39,628    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-02 03:18:39,628    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 03:18:39,628    trend_only_2x    equity $   915.67  exposure $     +643  no trade
+2027-01-02 03:18:39,628    oscillators_2x   equity $   763.73  exposure $       +0  no trade
+2027-01-02 03:18:39,628    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 03:18:39,628    dist_ma20_2x     equity $   800.69  exposure $     +267  OPEN LONG
+2027-01-02 03:18:39,631 hour 2027-01-02 01:00 UTC  BTC $47,134
+2027-01-02 03:18:39,631    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 03:18:39,631    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 03:18:39,631    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 03:18:39,631    trend_only_2x    equity $   920.45  exposure $     +643  
+2027-01-02 03:18:39,631    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-02 03:18:39,631    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 03:18:39,631    dist_ma20_2x     equity $   802.78  exposure $     +267  
+2027-01-02 03:18:39,634 hour 2027-01-02 02:00 UTC  BTC $47,162
+2027-01-02 03:18:39,634    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 03:18:39,634    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 03:18:39,634    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 03:18:39,634    trend_only_2x    equity $   920.81  exposure $     +643  
+2027-01-02 03:18:39,634    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-02 03:18:39,634    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 03:18:39,634    dist_ma20_2x     equity $   802.94  exposure $     +267  
+2027-01-02 11:17:53,130 paper trader started: 7 bots, BTC-USD
+2027-01-02 11:17:54,469 hour 2027-01-02 03:00 UTC  BTC $47,236
+2027-01-02 11:17:54,469    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 11:17:54,469    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 11:17:54,469    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,469    trend_only_2x    equity $   921.78  exposure $     +643  
+2027-01-02 11:17:54,469    oscillators_2x   equity $   763.73  exposure $       +0  
+2027-01-02 11:17:54,469    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,469    dist_ma20_2x     equity $   803.36  exposure $     +267  
+2027-01-02 11:17:54,491 hour 2027-01-02 04:00 UTC  BTC $46,939
+2027-01-02 11:17:54,491    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-02 11:17:54,491    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-02 11:17:54,492    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,492    trend_only_2x    equity $   917.52  exposure $     +322  no trade
+2027-01-02 11:17:54,492    oscillators_2x   equity $   763.68  exposure $     -255  OPEN SHORT
+2027-01-02 11:17:54,492    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,492    dist_ma20_2x     equity $   801.61  exposure $     +534  OPEN LONG
+2027-01-02 11:17:54,494 hour 2027-01-02 05:00 UTC  BTC $46,819
+2027-01-02 11:17:54,494    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 11:17:54,494    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 11:17:54,494    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,494    trend_only_2x    equity $   916.74  exposure $     +322  
+2027-01-02 11:17:54,494    oscillators_2x   equity $   764.33  exposure $     -255  
+2027-01-02 11:17:54,494    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,494    dist_ma20_2x     equity $   800.25  exposure $     +534  
+2027-01-02 11:17:54,497 hour 2027-01-02 06:00 UTC  BTC $46,864
+2027-01-02 11:17:54,497    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 11:17:54,497    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 11:17:54,497    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,497    trend_only_2x    equity $   917.03  exposure $     +322  
+2027-01-02 11:17:54,497    oscillators_2x   equity $   764.09  exposure $     -255  
+2027-01-02 11:17:54,497    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,497    dist_ma20_2x     equity $   800.76  exposure $     +534  
+2027-01-02 11:17:54,499 hour 2027-01-02 07:00 UTC  BTC $46,732
+2027-01-02 11:17:54,499    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 11:17:54,499    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 11:17:54,500    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,500    trend_only_2x    equity $   916.17  exposure $     +322  
+2027-01-02 11:17:54,500    oscillators_2x   equity $   764.80  exposure $     -255  
+2027-01-02 11:17:54,500    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,500    dist_ma20_2x     equity $   799.25  exposure $     +534  
+2027-01-02 11:17:54,519 hour 2027-01-02 08:00 UTC  BTC $46,894
+2027-01-02 11:17:54,519    all_metrics_1x   equity $   936.05  exposure $       +0  no trade
+2027-01-02 11:17:54,519    all_metrics_2x   equity $   854.27  exposure $       +0  no trade
+2027-01-02 11:17:54,519    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,519    trend_only_2x    equity $   916.85  exposure $       +0  no trade
+2027-01-02 11:17:54,519    oscillators_2x   equity $   763.92  exposure $     -255  no trade
+2027-01-02 11:17:54,519    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,519    dist_ma20_2x     equity $   801.05  exposure $     +801  OPEN LONG
+2027-01-02 11:17:54,522 hour 2027-01-02 09:00 UTC  BTC $46,882
+2027-01-02 11:17:54,522    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 11:17:54,522    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 11:17:54,522    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,522    trend_only_2x    equity $   916.85  exposure $       +0  
+2027-01-02 11:17:54,522    oscillators_2x   equity $   763.99  exposure $     -255  
+2027-01-02 11:17:54,522    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,522    dist_ma20_2x     equity $   800.85  exposure $     +801  
+2027-01-02 11:17:54,524 hour 2027-01-02 10:00 UTC  BTC $47,122
+2027-01-02 11:17:54,524    all_metrics_1x   equity $   936.05  exposure $       +0  
+2027-01-02 11:17:54,524    all_metrics_2x   equity $   854.27  exposure $       +0  
+2027-01-02 11:17:54,524    all_metrics_5x   equity $   824.83  exposure $       +0  
+2027-01-02 11:17:54,524    trend_only_2x    equity $   916.85  exposure $       +0  
+2027-01-02 11:17:54,524    oscillators_2x   equity $   762.69  exposure $     -255  
+2027-01-02 11:17:54,524    volume_vol_2x    equity $   558.65  exposure $       +0  
+2027-01-02 11:17:54,524    dist_ma20_2x     equity $   804.95  exposure $     +801  
